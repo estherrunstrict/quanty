@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-01T06:30:29.246281+09:00",
+  "generated_at": "2026-12-01T16:15:21.067854+09:00",
   "stats": {
-    "total": 495,
-    "queued": 413,
+    "total": 500,
+    "queued": 418,
     "summarized": 82,
     "ingested": 0,
     "dismissed": 0,
-    "last_gc_at": "2026-12-01T06:30:29.246131+09:00",
+    "last_gc_at": "2026-12-01T16:15:21.067709+09:00",
     "last_gc_removed": 0
   },
   "queue": [
@@ -14359,6 +14359,148 @@
       "discovered": "2026-11-26",
       "matched_keywords": [
         "factor"
+      ],
+      "status": "queued",
+      "ingested_into": null,
+      "claude_summary": null,
+      "claude_suggested_action": null,
+      "dismissed_reason": null
+    },
+    {
+      "id": "arxiv:2611.39911",
+      "source": "arxiv",
+      "title": "Portfolio Optimisation with Causal Networks",
+      "authors": [
+        "Joshua Muthu"
+      ],
+      "abstract": "Hierarchical portfolio allocators typically take the return correlation matrix as their input, but correlation carries no notion of direction or causality. Causal discovery algorithms supply this as a directed acyclic graph (DAG), which can be decomposed into a skeleton (which assets are linked) and edge orientations (which assets affect which). This paper asks whether replacing the correlation matrix in hierarchical allocation with a causal graph improves performance, and how much of any improvement comes from the skeleton rather than the orientations. I feed an identical DAG to two classes of allocators: one that uses only the graph's skeleton, and a new family that also uses its edge orientations. Comparing them with each other and with standard Hierarchical Risk Parity (HRP) decomposes the effect of the graph into its two components. I estimate this decomposition on a 99-asset subset of the S&P 500 over 2007-2024, with four estimation windows from 9 months to 2 years, using DYNOTEARS and VARLiNGAM for causal discovery. Replacing the correlation matrix with a causal DAG does not improve the Sharpe ratio. Standard HRP outperforms the graph-fed allocators at the two shorter windows, while at the two longer windows, that is not the case (though the performance difference is slight). The skeleton lowers performance at every window and the edge orientations offset this, so the total effect is indistinguishable from zero. The orientations' contribution comes from the DAG's removal of the common market factor: a de-factored covariance built without any graph reproduces it. No comparison is statistically significant after accounting for the search over allocators.",
+      "categories": [
+        "q-fin.PM",
+        "cs.LG",
+        "q-fin.ST",
+        "stat.ML"
+      ],
+      "url": "https://arxiv.org/abs/2611.39911v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.39911v1",
+      "doi": null,
+      "year": 2026,
+      "published": "2026-11-29",
+      "discovered": "2026-12-01",
+      "matched_keywords": [
+        "risk parity",
+        "factor"
+      ],
+      "status": "queued",
+      "ingested_into": null,
+      "claude_summary": null,
+      "claude_suggested_action": null,
+      "dismissed_reason": null
+    },
+    {
+      "id": "arxiv:2611.40394",
+      "source": "arxiv",
+      "title": "Does News Sentiment Add to Return Forecasts? A Leakage-Controlled Walk-Forward Evaluation with Market-Aligned Labels",
+      "authors": [
+        "Sohom Mandal"
+      ],
+      "abstract": "Does news sentiment help predict stock returns? This paper tests a simple idea on market data: add a causal headline-sentiment signal to a standard set of price-based features and check, under strict out-of-sample rules, whether next-day return forecasts improve. Sentiment is zero when there is no news and otherwise carried forward with exponential decay after a one-day publication lag, so it never uses future information. Using 4,843 headlines and daily prices for NVIDIA (NVDA) and JPMorgan Chase (JPM), every threshold, scaler and hyperparameter is fitted on training data only, and models are evaluated on expanding walk-forward windows against a random-walk forecast, a historical mean, AR(1), ridge regression and LightGBM. Over 476 out-of-sample days in 2019-2020, no model beats the zero-return forecast with statistical confidence on the pooled sample, and adding sentiment changes mean squared error by less than 0.6% in either direction (all p-values above 0.6). The only significant gain over the random walk is for NVDA with linear models, concentrated in the 2020 market crash. A long/short rule on the ridge forecasts earns a large return for NVDA over a short, unusual period but loses money for JPM. On a three-class market-impact label, a majority-class rule reaches 74% accuracy but only 0.33 balanced accuracy, showing why accuracy alone is misleading. The pipeline is short, fully reproducible, and ends with concrete extensions.",
+      "categories": [
+        "q-fin.TR",
+        "q-fin.RM"
+      ],
+      "url": "https://arxiv.org/abs/2611.40394v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.40394v1",
+      "doi": null,
+      "year": 2026,
+      "published": "2026-11-30",
+      "discovered": "2026-12-01",
+      "matched_keywords": [
+        "walk-forward"
+      ],
+      "status": "queued",
+      "ingested_into": null,
+      "claude_summary": null,
+      "claude_suggested_action": null,
+      "dismissed_reason": null
+    },
+    {
+      "id": "arxiv:2611.35740",
+      "source": "arxiv",
+      "title": "The Graded Kilobyte: Assembling a Commodity Market for AI Inference",
+      "authors": [
+        "Nicholas R. Sarantinos"
+      ],
+      "abstract": "Today AI inference is sold in heterogeneous, hard-to-compare units that are not well aligned with buyers' incentives. It is also largely a credence good: buyers cannot reliably judge quality even after the answer arrives. We argue that solving these two problems is enough for a commodity market in AI inference to assemble itself. For measurement, we propose a meter: a price per kilobyte of zstd-compressed output, with input and reasoning unmetered. Anyone can reproduce the measurement, and padding discounts itself. The meter counts volume but never judges, because a meter that judges is a meter that can be argued with. For quality, we propose an expert: an institution that grades models and sellers through procedurally generated benchmarks with no fixed test set that can leak, live probes with known answers mixed into production traffic, and routing informed by both. On this foundation, a market assembles itself. The product is the Graded Kilobyte: output certified statistically rather than by inspection, like a tanker of tested milk, and sold in grades (100, 97, 85) that are re-marked as the frontier moves. On top of that: a live, quality-adjusted index. Forwards and full-requirements service. Then auctions, speculation, and finally an exchange whose forward curve prices the pace of AI progress. Safety is the same credence problem, worse: the public debates it without hard measurements to check. The expert publishes third-party safety measurements. Finally, this new market can inherit a century of commodity regulation rather than wait for new law.",
+      "categories": [
+        "econ.GN",
+        "cs.GT",
+        "q-fin.TR"
+      ],
+      "url": "https://arxiv.org/abs/2611.35740v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.35740v1",
+      "doi": null,
+      "year": 2026,
+      "published": "2026-11-26",
+      "discovered": "2026-12-01",
+      "matched_keywords": [
+        "commodity"
+      ],
+      "status": "queued",
+      "ingested_into": null,
+      "claude_summary": null,
+      "claude_suggested_action": null,
+      "dismissed_reason": null
+    },
+    {
+      "id": "arxiv:2611.39172",
+      "source": "arxiv",
+      "title": "FinRegimeBench: Evaluation Protocols Change Conclusions in Self-Supervised Market Regime Identification",
+      "authors": [
+        "Weijia Han",
+        "Lisha Qu"
+      ],
+      "abstract": "Identifying market regimes helps characterise changing market conditions and informs allocation and risk decisions. Self-supervised learning offers a way to learn market structure without predefined regime labels, but whether its representations transfer across asset classes remains unclear. Existing studies use different data and evaluation procedures, making it difficult to distinguish representation quality from evaluation choices. We introduce FinRegimeBench, a benchmark for testing whether learned representations improve cross-asset regime identification beyond simple correlation and volatility features. It compares methods under shared evaluation rules and examines their sensitivity to the protocol and market period. In the primary comparison, some methods show modest average gains, but their lack of persistence across periods limits the evidence for a general advantage over simple features. These findings highlight evaluation design and temporal robustness as central to assessing progress in financial representation learning. The benchmark provides a reproducible basis for comparing methods and assessing which apparent improvements are robust.",
+      "categories": [
+        "cs.LG",
+        "q-fin.ST"
+      ],
+      "url": "https://arxiv.org/abs/2611.39172v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.39172v1",
+      "doi": null,
+      "year": 2026,
+      "published": "2026-11-29",
+      "discovered": "2026-12-01",
+      "matched_keywords": [
+        "regime"
+      ],
+      "status": "queued",
+      "ingested_into": null,
+      "claude_summary": null,
+      "claude_suggested_action": null,
+      "dismissed_reason": null
+    },
+    {
+      "id": "arxiv:2611.38974",
+      "source": "arxiv",
+      "title": "Conditional Extreme Market Risk Forecasting from Intraday Return Curves",
+      "authors": [
+        "Mohamed Chaouch",
+        "Amina Angelika Bouchentouf"
+      ],
+      "abstract": "We develop a semiparametric framework for forecasting extreme conditional Value-at-Risk (VaR) and Expected Shortfall (ES) using intraday return curves rather than daily summary statistics. Under a functional location-scale model, the conditional mean and volatility of next-day returns are estimated by local linear regression, while extreme tail risk is estimated through the Hill estimator and Weissman extrapolation applied to standardized residuals. We establish consistency and asymptotic normality under stationary, ergodic functional processes and show that location and scale estimation is asymptotically negligible relative to the extreme-value step. Monte Carlo experiments confirm that the feasible estimator approaches its oracle counterpart as probability levels become more extreme and tails become heavier, whereas operator estimation remains a significant source of error at moderate levels. A decade-long out-of-sample application to the iShares S&P 500 Value ETF using one-minute bid-ask data shows that the functional model achieves the most accurate unconditional coverage among five competing specifications at the 99.5% level. During market stress, it is the only model passing both conditional coverage and dynamic quantile tests. Its advantage thus lies in the timing rather than the average magnitude of extreme forecasts: GARCH-EVT achieves a lower average joint VaR-ES loss, while the functional model remains conservative in calm markets. These findings highlight the ability of intraday price curves to improve tail-risk forecast dynamics during stress episodes and motivate hybrid specifications combining parametric volatility filters with functional high-frequency information.",
+      "categories": [
+        "stat.ME",
+        "q-fin.RM",
+        "q-fin.ST"
+      ],
+      "url": "https://arxiv.org/abs/2611.38974v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.38974v1",
+      "doi": null,
+      "year": 2026,
+      "published": "2026-11-28",
+      "discovered": "2026-12-01",
+      "matched_keywords": [
+        "ETF"
       ],
       "status": "queued",
       "ingested_into": null,
