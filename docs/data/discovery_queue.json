@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-01T16:15:21.067854+09:00",
+  "generated_at": "2026-12-02T06:30:30.515975+09:00",
   "stats": {
-    "total": 500,
-    "queued": 418,
+    "total": 502,
+    "queued": 420,
     "summarized": 82,
     "ingested": 0,
     "dismissed": 0,
-    "last_gc_at": "2026-12-01T16:15:21.067709+09:00",
+    "last_gc_at": "2026-12-02T06:30:30.515871+09:00",
     "last_gc_removed": 0
   },
   "queue": [
@@ -14501,6 +14501,66 @@
       "discovered": "2026-12-01",
       "matched_keywords": [
         "ETF"
+      ],
+      "status": "queued",
+      "ingested_into": null,
+      "claude_summary": null,
+      "claude_suggested_action": null,
+      "dismissed_reason": null
+    },
+    {
+      "id": "arxiv:2611.41189",
+      "source": "arxiv",
+      "title": "Anchored Identification of Market Regimes for Dynamic Asset Allocation",
+      "authors": [
+        "Antoine Allain",
+        "Florian Kogelbauer"
+      ],
+      "abstract": "A portfolio manager who allocates assets depending on market regimes needs the regimes to retain their economic meaning when the underlying model is re-estimated. We develop a semi-supervised procedure that uses economic templates and fourteen historical months selected as clear examples of crisis, inflation, expansion, or fragile market conditions to guide the identification of these regimes. Using twelve monthly macro-financial indicators from 1971 to 2026, we evaluate the procedure in Gaussian and Student-$t$ mixture models and hidden Markov models, with Hungarian matching and constrained expectation-maximization as benchmarks. From January 1990 through April 2026, the same three-asset allocation rule applied to the Student-$t$ hidden Markov model produced annualized sample Sharpe ratios of 1.19 under anchored identification, 0.98 under Hungarian matching, and 0.83 under constrained EM. The anchored strategy compounded at 9.16\\% per year with a maximum drawdown of 17.08\\%, compared with 7.01\\% growth and a 33.15\\% drawdown for equal weighting of the same three assets. Buy-and-hold US equities earned more, at 11.07\\% per year, and experienced a maximum drawdown of 50.95\\%.",
+      "categories": [
+        "q-fin.PM"
+      ],
+      "url": "https://arxiv.org/abs/2611.41189v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.41189v1",
+      "doi": null,
+      "year": 2026,
+      "published": "2026-11-30",
+      "discovered": "2026-12-02",
+      "matched_keywords": [
+        "regime",
+        "drawdown"
+      ],
+      "status": "queued",
+      "ingested_into": null,
+      "claude_summary": null,
+      "claude_suggested_action": null,
+      "dismissed_reason": null
+    },
+    {
+      "id": "arxiv:2611.41833",
+      "source": "arxiv",
+      "title": "Two Faces of Financial Chaos",
+      "authors": [
+        "Masoud Ataei",
+        "Shengyuan Chen",
+        "Zijiang Yang",
+        "Sepideh Forouzi"
+      ],
+      "abstract": "The VIX measures the implied volatility of a stock index, and it is silent when stocks move apart while the index stays calm. The financial chaos index (FCIX) measures the realized disagreement among the returns of all pairs of stocks, and this paper studies what the FCIX records that the VIX does not. The closed form of the FCIX equals the average pairwise disagreement of returns, and its exact relation to the tensor index, its sampling error and its sensitivity to the collapse of a single stock are derived. An exact accounting splits the monthly FCIX into implied index variance, a wedge between realized and implied market variance, the realized co-movement of stocks and a form term. For the 1,000 largest U.S.\\ stocks over 1990--2025, implied variance accounts for 42\\% of the variance of excess chaos. Between a third and a half of the high-chaos episodes are led by dispersion and not by the VIX, and such episodes occur throughout the sample. They arise from falling co-movement, from market turmoil beyond what index options price and, in one case, from the collapse of a single stock. Months in which the news concentrates on few themes have higher implied variance and higher realized co-movement but no more dispersion, and lagged news has no robust predictive content. A regime-switching model with exponential bursts describes the eras of market chaos, and its density-forecast gains over Gaussian benchmarks stem mostly from the fat tail revealed by March 2020.",
+      "categories": [
+        "q-fin.ST",
+        "econ.EM",
+        "physics.soc-ph",
+        "stat.AP"
+      ],
+      "url": "https://arxiv.org/abs/2611.41833v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.41833v1",
+      "doi": null,
+      "year": 2026,
+      "published": "2026-11-30",
+      "discovered": "2026-12-02",
+      "matched_keywords": [
+        "regime"
       ],
       "status": "queued",
       "ingested_into": null,
