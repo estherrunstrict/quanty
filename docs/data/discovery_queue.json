@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-02T16:15:25.541418+09:00",
+  "generated_at": "2026-12-03T06:30:29.089751+09:00",
   "stats": {
-    "total": 502,
-    "queued": 420,
+    "total": 508,
+    "queued": 426,
     "summarized": 82,
     "ingested": 0,
     "dismissed": 0,
-    "last_gc_at": "2026-12-02T16:15:25.541312+09:00",
+    "last_gc_at": "2026-12-03T06:30:29.089630+09:00",
     "last_gc_removed": 0
   },
   "queue": [
@@ -14561,6 +14561,174 @@
       "discovered": "2026-12-02",
       "matched_keywords": [
         "regime"
+      ],
+      "status": "queued",
+      "ingested_into": null,
+      "claude_summary": null,
+      "claude_suggested_action": null,
+      "dismissed_reason": null
+    },
+    {
+      "id": "arxiv:2612.01559",
+      "source": "arxiv",
+      "title": "The construction premium",
+      "authors": [
+        "Christoph Scheuch",
+        "Stefan Voigt"
+      ],
+      "abstract": "Factors that sort on the same characteristic earn different alphas, depending on how they are constructed. Across 23,040 specifications of each of 170 characteristics, a Bayesian hierarchical model separates the alpha of a characteristic from the construction premium of each choice. Out of sample, the factors with the largest construction premium earn a CAPM alpha 3.5% per year higher than those with the smallest, with a Sharpe ratio of 1.56. The factors earn this construction premium in microcaps and through frequent trades. Trading costs absorb the premium from microcaps, and the premium from frequent trades when the characteristic changes fast.",
+      "categories": [
+        "q-fin.PM"
+      ],
+      "url": "https://arxiv.org/abs/2612.01559v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.01559v1",
+      "doi": null,
+      "year": 2026,
+      "published": "2026-12-01",
+      "discovered": "2026-12-03",
+      "matched_keywords": [
+        "factor"
+      ],
+      "status": "queued",
+      "ingested_into": null,
+      "claude_summary": null,
+      "claude_suggested_action": null,
+      "dismissed_reason": null
+    },
+    {
+      "id": "arxiv:2612.01061",
+      "source": "arxiv",
+      "title": "Uniform Estimation of Portfolio Fourth Moments in a Basis of Sign Symmetry",
+      "authors": [
+        "Xiaoyu Li",
+        "Zhizhou Sha",
+        "Shuozhe Li"
+      ],
+      "abstract": "We study uniform estimation of the portfolio fourth moment $m_4(w) = \\mathbb{E}\\langle w,x\\rangle^4$ over weights $w\\in\\mathbb{R}^n$ of $n$ assets from $T$ i.i.d. observations. Without structure, the minimax rate $\\sqrt{n/T}$ is attained only by exponential-time estimators, the sample cokurtosis tensor needs $T$ of order $n^2$ (sub-Gaussian case), and no polynomial-time procedure is known to succeed when $T$ is of order $n$. Motivated by even-core estimators, we analyze laws sign-symmetric in an orthogonal basis. In a known basis, normalizing $m_4(w)$ by the squared variance gives a quadratic form on the probability simplex, reducing uniform tensor control to entrywise matrix control: an $O(n^2T)$ median-of-means estimator attains uniform relative error $\\sqrt{μ\\log n/T}$ under eighth moments bounded by $μ$, matched by minimax lower bounds in $(n,T)$ for fixed $μ$ and jointly in $(n,μ,T)$ for $T\\geμ\\log n$. For an eigenbasis of an independent covariance estimate $\\widehatΣ$ in a factor model with $r$ sign-symmetric factors and a rotation-invariant bulk, only the $r$ factor directions matter, adding error $\\sqrt{μ_* r}\\|\\widehatΣ-Σ\\|_{\\mathrm{op}}/g$ on the scale $\\|Σ\\|_{\\mathrm{op}}^2\\|w\\|^4$ ($g$ the eigengap). A one-factor Gaussian lower bound of order $\\sqrt{nσ^2/(θT)}$ (for $T$ above a threshold of order $nσ^2θ/g^2$) links the rate to effective rank. We also derive the exact expectation of the HOSVD Gram matrix. Simulations confirm the contrast between relative and absolute scales and the bias floor without bulk rotation invariance, while studies on 49 daily industry portfolios show how non-stationarity and extreme-day concentration keep Gaussian and elliptical baselines competitive at moderate $T$.",
+      "categories": [
+        "math.ST",
+        "q-fin.PM",
+        "q-fin.RM",
+        "q-fin.ST"
+      ],
+      "url": "https://arxiv.org/abs/2612.01061v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.01061v1",
+      "doi": null,
+      "year": 2026,
+      "published": "2026-12-01",
+      "discovered": "2026-12-03",
+      "matched_keywords": [
+        "factor"
+      ],
+      "status": "queued",
+      "ingested_into": null,
+      "claude_summary": null,
+      "claude_suggested_action": null,
+      "dismissed_reason": null
+    },
+    {
+      "id": "arxiv:2612.02319",
+      "source": "arxiv",
+      "title": "Options Flow in Spot Crypto ETFs Does Not Predict the Weekend: A Pre-Specified Null, a Contrarian Lead, and a Frozen Forward Test",
+      "authors": [
+        "Henry Zhang"
+      ],
+      "abstract": "Spot bitcoin and ether ETFs trade options during US market hours, while the coins they hold trade all weekend. Does Friday's options flow in these ETFs predict the weekend crypto move? We test this with the printed flow that retail traders see: notable prints recorded by a commercial flow provider on IBIT, ETHA, FBTC, GBTC, ARKB and BITO, labelled bullish or bearish by the usual aggressor and type rules. A pre-specified grid of 12 Friday signals against seven weekend targets, on 60 weekends from July 2025 to September 2026, finds nothing: the lowest p-value among 84 cells is 0.011 against a Bonferroni bar of 0.0006, the flow's direction call is right 50% of the time at 48 hours, and the lowest raw p-values belong to two naive baselines. Sixty weekends can only detect a rank correlation above about 0.43, so this rules out a large effect, not a moderate one. A second grid, written after the first was read, pools flow over 1 to 20 days and looks up to two weeks ahead. The sign is contrarian almost everywhere, but most of the apparent strength is a regime: the 20-day call share trends strongly over the sample, and its predictive correlation shrinks from -0.26 to about -0.11 once both series are detrended. One cell stands out: 20-day basket bull share against the two-week ETH return (Spearman -0.42, -0.41 detrended, present in both halves). It does not clear the grid's bar (Bonferroni-adjusted p about 0.3), though robust to overlapping two-week returns (Hansen-Hodrick t = -3.3; -0.46 and -0.37 on two non-overlapping halves). Found in-sample, on one asset, with no known mechanism, it is hypothesis generation. We froze it as a rule with fixed acceptance criteria, judged once after 25 resolved non-overlapping Friday calls from 9 October 2026. That takes about two years. By simulation the criteria pass a null signal in under 2% of paths and a signal half the in-sample size in about a third.",
+      "categories": [
+        "q-fin.TR",
+        "q-fin.ST"
+      ],
+      "url": "https://arxiv.org/abs/2612.02319v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.02319v1",
+      "doi": null,
+      "year": 2026,
+      "published": "2026-12-01",
+      "discovered": "2026-12-03",
+      "matched_keywords": [
+        "regime",
+        "ETF"
+      ],
+      "status": "queued",
+      "ingested_into": null,
+      "claude_summary": null,
+      "claude_suggested_action": null,
+      "dismissed_reason": null
+    },
+    {
+      "id": "arxiv:2612.02302",
+      "source": "arxiv",
+      "title": "Testing the Premises Behind Popular Technical-Analysis Scripts under Pre-Registration",
+      "authors": [
+        "Henry Zhang"
+      ],
+      "abstract": "The most popular technical-analysis scripts on retail charting platforms are not textbook indicators but drawn constructs: Fibonacci retracements, regression channels, moving-average ribbons, recency-weighted support levels and pivot-anchored channels. Testing each script would test its author. We instead extract the small number of falsifiable premises the scripts share and test each one, at its conventional parameters, with one frozen rule and no parameter search. We add eight textbook oscillator claims, the volatility-squeeze premise, five pivot-anchored channel claims at a published script's defaults, a 232-cell grid of single-condition daily rules, and a hidden-Markov-model (HMM) regime trading system. Every test was pre-registered, run through one open-source engine with a fixed battery of nine gates, judged on a session-weighted portfolio mean, and compared with simply being long. Nothing is supported. One premise, a rising regression channel bought at its lower band, passed all nine discovery gates and then lost 22 bps per session in validation. In validation every drawn-construct premise did worse than being long, the 0.618 Fibonacci decile was beaten by both of its neighbours in both windows, the squeeze preceded moves half the size of an ordinary session, and channel breakouts reverted on both sides at once. All four discovery passers in the rule grid were one feature in both directions, an artifact of a window in which being invested paid. We report every rule, and we explain why several holdouts were deliberately left unread.",
+      "categories": [
+        "q-fin.TR",
+        "q-fin.ST"
+      ],
+      "url": "https://arxiv.org/abs/2612.02302v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.02302v1",
+      "doi": null,
+      "year": 2026,
+      "published": "2026-12-01",
+      "discovered": "2026-12-03",
+      "matched_keywords": [
+        "regime"
+      ],
+      "status": "queued",
+      "ingested_into": null,
+      "claude_summary": null,
+      "claude_suggested_action": null,
+      "dismissed_reason": null
+    },
+    {
+      "id": "arxiv:2612.01403",
+      "source": "arxiv",
+      "title": "The critical transaction cost in market impact games: a proof for convex decay kernels, and counterexamples",
+      "authors": [
+        "Akash Deep",
+        "Svetlozar T. Rachev"
+      ],
+      "abstract": "We study critical quadratic transaction costs in discrete-time market impact games with transient price impact. Equilibrium strategies are linear combinations of two basis vectors, one for the common part of the traders' inventories and one for their differences, and for small costs these vectors can contain trades of opposite signs. For nonnegative, convex, nonincreasing, nonconstant decay kernels we prove that both vectors are nonnegative on arbitrary trading grids at and above universal cost levels, which settles conjectures of Schied and Zhang and of Luo and Schied for such kernels. If the kernel is continuous at the origin, the levels are sharp: below them, negative components appear on grids with a sufficiently short first or last step. The result for the common-inventory vector allows several traders and a common risk aversion with a convex variance function. For the other vector a backward recursion needs only monotone decay and a nondecreasing variance function, and it gives the exact level of a fixed grid when the last step is binding. Rational counterexamples show that positive definiteness alone does not ensure nonnegativity, and that monotonicity alone does not suffice for the common-inventory vector. We characterise when nonnegative basis vectors produce one-directional individual trades and exhibit buy-backs above the universal level. The proof applies the second-difference operator of the grid and a nonnegative null-vector argument. Exact-arithmetic checks and a documented Lean formalisation support specified parts of the analysis; analytic inputs and the limits of the verification are stated separately.",
+      "categories": [
+        "q-fin.TR",
+        "q-fin.MF"
+      ],
+      "url": "https://arxiv.org/abs/2612.01403v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.01403v1",
+      "doi": null,
+      "year": 2026,
+      "published": "2026-12-01",
+      "discovered": "2026-12-03",
+      "matched_keywords": [
+        "transaction cost"
+      ],
+      "status": "queued",
+      "ingested_into": null,
+      "claude_summary": null,
+      "claude_suggested_action": null,
+      "dismissed_reason": null
+    },
+    {
+      "id": "arxiv:2612.01108",
+      "source": "arxiv",
+      "title": "Settlement Observability under CFTC Section 16.03: Part I: What the Disclosure Record Can Identify",
+      "authors": [
+        "Maksym Nechepurenko"
+      ],
+      "abstract": "The Commodity Futures Trading Commission (CFTC) has adopted new reporting requirements for certain event contracts. We audit Section 16.03 against three duration targets: source publication to exchange determination, its collector-relative counterpart, and determination to a venue settlement state. The settlement items added by Section 16.03(b)(2) name the event's time and date, conditional on occurrence, and a determining source. They do not themselves supply the source-publication, determination, or settlement-state timestamps needed for these targets. The mandate therefore does not guarantee direct evaluation. Identification depends on additional records and their semantic binding. We bind endpoints to predicates, retain precision and observation assumptions, and compute compatible duration ranges using classical difference constraints. Outputs distinguish points, finite intervals, one-sided bounds, unbounded ranges, and targets that cannot yet be evaluated. Observationally equivalent histories show why public records need not identify account cash availability without an additional link. Constructed examples address stale negative observations, shared clock error, reduced timestamp precision, and inconsistent evidence. Exact-arithmetic calculations are checked by exhaustive assignment enumeration within 120 sampled closed systems and 2,300 sampled strict systems. No venue latency is estimated. A proposed, unregistered protocol specifies a small Consumer Price Index (CPI) contract case series after 29 January 2027. The contribution is an auditable application of established identification and temporal-reasoning methods to the disclosure regime, with a prospective test of its practical information content.",
+      "categories": [
+        "q-fin.TR"
+      ],
+      "url": "https://arxiv.org/abs/2612.01108v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.01108v1",
+      "doi": null,
+      "year": 2026,
+      "published": "2026-12-01",
+      "discovered": "2026-12-03",
+      "matched_keywords": [
+        "regime",
+        "commodity"
       ],
       "status": "queued",
       "ingested_into": null,
