@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-03T06:30:29.089751+09:00",
+  "generated_at": "2026-12-03T16:15:20.753154+09:00",
   "stats": {
-    "total": 508,
-    "queued": 426,
+    "total": 512,
+    "queued": 430,
     "summarized": 82,
     "ingested": 0,
     "dismissed": 0,
-    "last_gc_at": "2026-12-03T06:30:29.089630+09:00",
+    "last_gc_at": "2026-12-03T16:15:20.753048+09:00",
     "last_gc_removed": 0
   },
   "queue": [
@@ -14728,6 +14728,126 @@
       "discovered": "2026-12-03",
       "matched_keywords": [
         "regime",
+        "commodity"
+      ],
+      "status": "queued",
+      "ingested_into": null,
+      "claude_summary": null,
+      "claude_suggested_action": null,
+      "dismissed_reason": null
+    },
+    {
+      "id": "arxiv:2612.04137",
+      "source": "arxiv",
+      "title": "Reinforcement Learning of Active Weights for Portfolio Optimization",
+      "authors": [
+        "Joshua Rosaler",
+        "Keiko Kimura",
+        "Hanyi Chen",
+        "Guanchao Feng",
+        "Dan Mbanga"
+      ],
+      "abstract": "While most work on reinforcement learning for portfolio optimization assumes an action space of next-timestep portfolio weights, this study explores a novel approach in which the action space consists of recommended active weights with respect to a given benchmark. By asking the RL agent to learn only tilts with respect to a given set of benchmark weights rather than full portfolio weights, this approach reduces the burden placed on the RL agent in its goal to surpass the benchmark. Focusing on information ratio as the central measure of out-of-sample performance, we introduce the differential information ratio - a straightforward generalization to the context of active management of (Moody & Saffell, 1998)'s differential Sharpe ratio - as our reward function. Like (Sood et al, 2026), who use the differential Sharpe ratio for their RL reward, we compare our RL approach to strategies based on traditional mean-variance-optimization (MVO) methods, but within the context of an active management approach, where the RL agent learns active weights with respect to a given benchmark and the reward is defined specifically with respect to the benchmark. As a proof of concept, we implement our study on a universe of 11 SPY GICs sector ETFs for both a cap-weighted benchmark (SPY), and an equal-weighted benchmark, showing that our active RL-based methodology surpasses both benchmarks and the corresponding active MVO-based strategies.",
+      "categories": [
+        "q-fin.CP",
+        "cs.LG",
+        "q-fin.PM",
+        "q-fin.RM",
+        "stat.AP"
+      ],
+      "url": "https://arxiv.org/abs/2612.04137v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.04137v1",
+      "doi": null,
+      "year": 2026,
+      "published": "2026-12-02",
+      "discovered": "2026-12-03",
+      "matched_keywords": [
+        "ETF",
+        "reinforcement learning"
+      ],
+      "status": "queued",
+      "ingested_into": null,
+      "claude_summary": null,
+      "claude_suggested_action": null,
+      "dismissed_reason": null
+    },
+    {
+      "id": "arxiv:2612.04096",
+      "source": "arxiv",
+      "title": "Diffusion of the correlation matrix of stock returns: empirical patterns and a model driven by the volatility of risk factors",
+      "authors": [
+        "Sebastien Valeyre"
+      ],
+      "abstract": "Measuring how the correlation matrix of stock returns changes over time is difficult, because the changes of the true matrix are hidden by measurement noise. We use five minute returns and reduce the matrix of 500 stocks to 23 market-neutral risk factors built from financial information, which makes it possible to measure the increments of the matrix. We characterise them by two patterns: the growth with the time lag of their largest eigenvalue, and the distribution of their eigenvalues. We consider a model in which only the volatilities of the risk factors are stochastic, a stochastic volatility model with constant correlations applied to the factors instead of the assets. Because the factors are not orthogonal, this is sufficient to make the eigenvectors diffuse: the leading eigenvectors are invested, at each date, in the factors that are the most volatile at that date. We compare this model with five standard models, based on Wishart processes, on the Wright-Fisher diffusion and on random walks on rotation matrices. Each model is calibrated on a single parameter, and the models are judged on the quantities that were not used in the calibration. The model driven by the factor volatilities is the closest to the measurements",
+      "categories": [
+        "q-fin.PM"
+      ],
+      "url": "https://arxiv.org/abs/2612.04096v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.04096v1",
+      "doi": null,
+      "year": 2026,
+      "published": "2026-12-02",
+      "discovered": "2026-12-03",
+      "matched_keywords": [
+        "factor"
+      ],
+      "status": "queued",
+      "ingested_into": null,
+      "claude_summary": null,
+      "claude_suggested_action": null,
+      "dismissed_reason": null
+    },
+    {
+      "id": "arxiv:2612.03106",
+      "source": "arxiv",
+      "title": "Scaling Past Memorization",
+      "authors": [
+        "Bradford Levy",
+        "Humzah Merchant"
+      ],
+      "abstract": "A burgeoning literature highlights that AI models exhibit look-ahead bias when evaluated on tasks involving information prior to their knowledge cutoffs. However, this literature largely examines models developed under a scaling paradigm different from that used for modern models. We explore whether this concern is still relevant under the current model development regime. Using a controlled experiment and an observational study of more than 160 model checkpoints, we find that the answer is nuanced. Specifically, scaling training data size for a fixed model capacity attenuates memorization but does so comparatively slowly such that memorization is not fully diminished even at extreme ratios of data to model capacity. Consequently, content or themes that appear repeatedly---such as macro trends, major events, or headline financial results---are very likely to be memorized by models.",
+      "categories": [
+        "cs.AI",
+        "q-fin.GN",
+        "q-fin.PM"
+      ],
+      "url": "https://arxiv.org/abs/2612.03106v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.03106v1",
+      "doi": null,
+      "year": 2026,
+      "published": "2026-12-02",
+      "discovered": "2026-12-03",
+      "matched_keywords": [
+        "regime",
+        "look-ahead bias"
+      ],
+      "status": "queued",
+      "ingested_into": null,
+      "claude_summary": null,
+      "claude_suggested_action": null,
+      "dismissed_reason": null
+    },
+    {
+      "id": "arxiv:2612.04031",
+      "source": "arxiv",
+      "title": "Contract Rolls Change the Persistence Benchmark for Commodity Futures Forecasts",
+      "authors": [
+        "Abhijit Gupta"
+      ],
+      "abstract": "A forecast of a published commodity futures quote may be scored against a different delivery contract from the one priced at the forecast origin. We measure how much this choice matters using public contract-identified quotes for 17 markets in 2021--2023. A pooled regression uses prices across maturities and an estimate of the next roll's contribution. On 35,579 active-quote forecasts at horizons of 1, 5 and 22 observed sessions, it reduces geometric mean root-mean-square error (RMSE) by 1.59% against a validation-selected price-only benchmark (95% block interval 1.10 to 2.07%). On the 34,300 windows where both targets can be marked, the gain is 0.96% for the active quote and -0.05% for the contract identified at the origin, a difference of 1.01 percentage points (paired interval 0.47 to 1.57). An exploratory benchmark that multiplies the observed forward spread by a training-period roll probability reduces active-quote RMSE by 1.89% against the price-only benchmark. The result identifies a predictable component of this archive's choice of contract. A general forecasting advantage over simple benchmarks remains unproven.",
+      "categories": [
+        "cs.CE",
+        "econ.EM",
+        "q-fin.ST",
+        "stat.AP"
+      ],
+      "url": "https://arxiv.org/abs/2612.04031v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.04031v1",
+      "doi": null,
+      "year": 2026,
+      "published": "2026-12-02",
+      "discovered": "2026-12-03",
+      "matched_keywords": [
         "commodity"
       ],
       "status": "queued",
