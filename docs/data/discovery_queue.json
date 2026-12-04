@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-04T06:30:35.169277+09:00",
+  "generated_at": "2026-12-04T16:15:24.322505+09:00",
   "stats": {
-    "total": 512,
-    "queued": 430,
+    "total": 513,
+    "queued": 431,
     "summarized": 82,
     "ingested": 0,
     "dismissed": 0,
-    "last_gc_at": "2026-12-04T06:30:35.169163+09:00",
+    "last_gc_at": "2026-12-04T16:15:24.322391+09:00",
     "last_gc_removed": 0
   },
   "queue": [
@@ -14849,6 +14849,34 @@
       "discovered": "2026-12-03",
       "matched_keywords": [
         "commodity"
+      ],
+      "status": "queued",
+      "ingested_into": null,
+      "claude_summary": null,
+      "claude_suggested_action": null,
+      "dismissed_reason": null
+    },
+    {
+      "id": "arxiv:2612.05866",
+      "source": "arxiv",
+      "title": "The Consensus Trap: LLM-Driven Algorithmic Trading, Crowding, and Fragility in Digital Asset Markets",
+      "authors": [
+        "Yiyao Yang"
+      ],
+      "abstract": "Institutional traders increasingly deploy foundation large language models (LLMs) to parse real-time news and execute low-latency algorithmic strategies, yet shared model architectures risk synchronizing order flows across the market. Exploiting the public launch of GPT4 as an exogenous shock in a 24/7 digital asset market free of trading halts, we employ a triple-difference (DDD) design across 20 major digital assets, comparing news-intensive to news-sparse digital assets during acute information arrivals. We uncover a fundamental efficiency-fragility trade-off: while foundation LLMs compress effective bid-ask spreads and accelerate intraday price discovery during news shocks, they simultaneously trigger a 48.30% surge in intraday flash crash tail risk. Using explainable machine learning, including Extreme Gradient Boosting (XGBoost) and Shapley Additive Explanations (SHAP), along with non-parametric bootstrap mediation, we show that non-linear cross-asset algorithmic crowding mediates 47.22% of the tail-risk amplification, whereas granular order splitting acts as a benign liquidity-provision mechanism. At the systemic level, unsupervised regime-switching and network structure analyses reveal that AI-driven synchronization increases latent contagion-regime occupancy, intensifies cross-group return co-movement, and expands multi-asset co-crash breadth by 54.57%. These findings remain robust to macroeconomic confounders, placebo falsifications, and alternative microstructure specifications. Finally, a friction-adjusted out-of-sample backtest demonstrates that conditioning market-making exposure on real-time crowding signals substantially mitigates flash-crash drawdowns. Overall, model homogeneity in AI trading acts as a novel channel of endogenous systemic fragility, underscoring the need for crowding-aware risk controls.",
+      "categories": [
+        "stat.AP",
+        "q-fin.TR"
+      ],
+      "url": "https://arxiv.org/abs/2612.05866v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.05866v1",
+      "doi": null,
+      "year": 2026,
+      "published": "2026-12-03",
+      "discovered": "2026-12-04",
+      "matched_keywords": [
+        "regime",
+        "drawdown"
       ],
       "status": "queued",
       "ingested_into": null,
