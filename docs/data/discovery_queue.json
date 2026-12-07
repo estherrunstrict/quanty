@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-05T06:30:28.713877+09:00",
+  "generated_at": "2026-12-07T16:15:26.162533+09:00",
   "stats": {
-    "total": 513,
-    "queued": 431,
+    "total": 514,
+    "queued": 432,
     "summarized": 82,
     "ingested": 0,
     "dismissed": 0,
-    "last_gc_at": "2026-12-05T06:30:28.713776+09:00",
+    "last_gc_at": "2026-12-07T16:15:26.162433+09:00",
     "last_gc_removed": 0
   },
   "queue": [
@@ -14877,6 +14877,30 @@
       "matched_keywords": [
         "regime",
         "drawdown"
+      ],
+      "status": "queued",
+      "ingested_into": null,
+      "claude_summary": null,
+      "claude_suggested_action": null,
+      "dismissed_reason": null
+    },
+    {
+      "id": "openalex:W7242561699",
+      "source": "openalex",
+      "title": "A Financial RPA Cloud Service System and Task Scheduling Optimization Based on an Improved MOPSO Algorithm",
+      "authors": [
+        "JinFeng Cheng"
+      ],
+      "abstract": "The Robotic Process Automation (RPA) cloud service system is widely used in the field of automated production, significantly improving enterprise management and production efficiency. However, in practical applications, it faces problems such as uneven resource allocation and poor stability. A cloud task scheduling model based on an improved particle swarm optimization algorithm is proposed in this study. A cloud service system scheduling model is constructed, and an improved particle swarm algorithm is introduced for solving it. Given that the algorithm has fallen into local optima, this study introduces reinforcement learning and adaptive parameter adjustment mechanisms to improve it. In performance testing, the Improved Multi-Objective Particle Swarm Optimization (Improved MOPSO) showed the smallest intergenerational inversion distance across both standard functions, outperforming similar models. In cloud task scheduling, the Improved MOPSO scheduling times for invoice processing and tax declaration were 32.2 seconds and 72.3 seconds, respectively, the shortest among similar models. In addition, in the 30-minute high-load resource scheduling, the Improved MOPSO restricted the peak resource occupancy rate to 24.6% in finance scheduling, significantly lower than the 98.2% of SMPSO and the 57.2% of HSG-NSGA-II. In multi-task flow testing, the Improved MOPSO performed the best in terms of network latency, load balancing, and processor utilization. In addition, in the 30-minute high-load scenario (month-end closing), the CPU utilization of the Improved MOPSO was consistently maintained above 90%, the maximum network latency was reduced to 92.6ms, and no compliance errors were recorded, significantly better than that of the comparison models. Simulation experiments demonstrate that this model can improve the efficiency and compliance of financial processes and provide technical support for intelligent financial systems.",
+      "categories": [],
+      "url": "https://doi.org/10.32738/jeppm-2026-163",
+      "pdf_url": null,
+      "doi": "10.32738/jeppm-2026-163",
+      "year": 2027,
+      "published": "2027-03-01",
+      "discovered": "2026-12-07",
+      "matched_keywords": [
+        "reinforcement learning"
       ],
       "status": "queued",
       "ingested_into": null,
