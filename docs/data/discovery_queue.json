@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-09T06:30:33.986894+09:00",
+  "generated_at": "2026-12-09T16:15:22.626452+09:00",
   "stats": {
-    "total": 520,
-    "queued": 438,
+    "total": 522,
+    "queued": 440,
     "summarized": 82,
     "ingested": 0,
     "dismissed": 0,
-    "last_gc_at": "2026-12-09T06:30:33.986785+09:00",
+    "last_gc_at": "2026-12-09T16:15:22.626289+09:00",
     "last_gc_removed": 0
   },
   "queue": [
@@ -15063,6 +15063,58 @@
       ],
       "url": "https://arxiv.org/abs/2612.11615v1",
       "pdf_url": "https://arxiv.org/pdf/2612.11615v1",
+      "doi": null,
+      "year": 2026,
+      "published": "2026-12-07",
+      "discovered": "2026-12-09",
+      "matched_keywords": [
+        "regime"
+      ],
+      "status": "queued",
+      "ingested_into": null,
+      "claude_summary": null,
+      "claude_suggested_action": null,
+      "dismissed_reason": null
+    },
+    {
+      "id": "arxiv:2612.13072",
+      "source": "arxiv",
+      "title": "Performance as a Path: Function-on-Scalar and Scalar-on-Function Regression for Comparing Trading-Strategy Backtest Paths",
+      "authors": [
+        "Krzysztof Ozimek"
+      ],
+      "abstract": "Standard - or more modern, probabilistic - strategy evaluation compresses an entire backtest into a handful of scalar statistics (performance measures), or random variables built around them, discarding information about a strategy's own performance trajectory, and about how two strategies' performance paths co-evolve conditionally on a scalar- or path-valued regressor. This paper introduces a path-based framework for comparing trading-strategy performance using functional data analysis (FDA), implemented through function-on-scalar regression (FoSR) and scalar-on-function regression (SoFR). We demonstrate it on the reference-relative performance paths of three illustrative long/flat strategies - a model-driven entry rule, an uninformed random baseline, and a buy-and-hold reference - simulated over a five-year S&P 500/SPY holdout and cut into 62 non-overlapping windows. FoSR regresses each window's whole reference-relative performance curve on the reference's own within-window maximum drawdown; SoFR regresses each window's end-of-window performance on the reference's own within-window cumulative-return curve. Across both regressions and two complementary path-summary statistics (signed mean and root-mean-square), the uninformed single-seed random strategy is consistently 2.4-3.0x more reactive to reference-path conditions than the model-driven strategy - a contrast invisible to endpoint statistics alone. The exercise is offered as a demonstration of a novel path-based strategy-assessment methodology, not as a claim of validated trading skill.",
+      "categories": [
+        "q-fin.ST"
+      ],
+      "url": "https://arxiv.org/abs/2612.13072v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.13072v1",
+      "doi": null,
+      "year": 2026,
+      "published": "2026-12-08",
+      "discovered": "2026-12-09",
+      "matched_keywords": [
+        "drawdown"
+      ],
+      "status": "queued",
+      "ingested_into": null,
+      "claude_summary": null,
+      "claude_suggested_action": null,
+      "dismissed_reason": null
+    },
+    {
+      "id": "arxiv:2612.12082",
+      "source": "arxiv",
+      "title": "Fractional distributions and polynomially tilted stable law",
+      "authors": [
+        "Stephen H. Lihn"
+      ],
+      "abstract": "Fractional distribution families can be organized around the polynomially tilted positive stable variable. We give an explicit parameter mapping for fractional gamma and fractional chi variables, relating degrees of freedom to the polynomial tilt exponent. A reciprocal transformation yields the characteristic branch with negative degrees of freedom. Under a joint parameter limit in which the magnitude of the degrees of freedom tends to infinity and the logarithmic variance converges to a positive finite limit, the centered logarithm of fractional chi converges to a normal variable. Its infinitely divisible representation also yields a classical tempered-stable approximation of index one. A Gaussian scale mixture with fractional-chi precision produces the generalized symmetric $α$-stable law (GSaS), with stability index $α$ and degrees-of-freedom parameter $k$. It includes symmetric $α$-stable (SaS), Student's $t$, and exponential-power laws. In the continuous domain of finite excess kurtosis $γ_2$ and central density, we describe the GSaS shape using the density-moment coordinates $v_1 = \\tfrac14\\log(1+γ_2/3)$ and $v_2 = \\tfrac23\\log(\\sqrt{2π}\\,\\operatorname{SPD})$, where $\\operatorname{SPD}$ is the peak density multiplied by the standard deviation. Both $\\pm k$ branches lie in the first quadrant of this diagram and share a lognormal-normal limiting boundary on the diagonal $v_1=v_2$. We use this diagram to fit symmetric approximations to return distributions for several financial assets and the bull and bear regimes of the the S\\&P 500 index (SPX). These examples illustrate GSaS calibration for synthetic return generation across assets and regimes with high excess kurtosis, pronounced central peaks, or large fitted $|k|$.",
+      "categories": [
+        "q-fin.ST"
+      ],
+      "url": "https://arxiv.org/abs/2612.12082v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.12082v1",
       "doi": null,
       "year": 2026,
       "published": "2026-12-07",
