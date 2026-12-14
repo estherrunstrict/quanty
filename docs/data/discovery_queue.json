@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-12T06:30:29.295747+09:00",
+  "generated_at": "2026-12-14T16:15:31.694008+09:00",
   "stats": {
-    "total": 523,
-    "queued": 441,
+    "total": 525,
+    "queued": 443,
     "summarized": 82,
     "ingested": 0,
     "dismissed": 0,
-    "last_gc_at": "2026-12-12T06:30:29.295626+09:00",
+    "last_gc_at": "2026-12-14T16:15:31.693908+09:00",
     "last_gc_removed": 0
   },
   "queue": [
@@ -15152,6 +15152,62 @@
       "matched_keywords": [
         "factor",
         "commodity"
+      ],
+      "status": "queued",
+      "ingested_into": null,
+      "claude_summary": null,
+      "claude_suggested_action": null,
+      "dismissed_reason": null
+    },
+    {
+      "id": "arxiv:2612.18797",
+      "source": "arxiv",
+      "title": "What Can Machine Learning Learn About Bitcoin's Next-Day Direction?",
+      "authors": [
+        "Wirachapong Suwanphibun",
+        "Shivesh Prakash",
+        "Xin Yang Soo"
+      ],
+      "abstract": "We forecast the sign of Bitcoin's next-24-hour return every hour, using 25 causal price, volatility and order-flow features from Binance spot data. We compare 20 supervised learners from eight families: penalised logistic regression, discriminant analysis, nearest neighbours, linear and kernel SVMs, a single tree, bagged and boosted trees, multilayer perceptrons and a GRU. We also include AR, Kalman-filter, $k$-means and momentum baselines. Every model is tuned with the same budget inside a purged quarterly walk-forward over 2019--2022 (development). The frozen protocol is then run once on 2023--2026 (final out-of-sample). Directional skill is small and fragile. Pooled test AUCs lie between 0.49 and 0.54, accuracy is at most 52%, and no model beats a constant forecast in log loss. The best development model, an RBF SVM (AUC 0.539), falls to 0.503 out of sample. Flexible learners reach in-sample AUCs of 0.7--1.0 yet do no better than a ridge logit or a one-variable momentum rule. Diagnostics locate the problem. Out-of-sample AUC is flat in model complexity once trees are averaged, and validation blocks are too noisy for hyperparameter search to help. Most remaining error comes from a drifting share of up-days that no model forecasts. A weak within-quarter ranking signal is nevertheless real: ridge and extra-trees AUCs each exceed 0.5 in 28 of 32 quarters. An expanding training window raises out-of-sample AUC by 0.02--0.03 by fixing the level. The same features predict 1- and 4-hour direction much better (AUC 0.54--0.56, above 0.5 in every quarter), so the learners work and the 24-hour signal is faint. Funding-rate, ETH and open-interest data add nothing. Features from a neural change-point detector trained on simulated breaks add nothing either, as inputs or inside a meta-labeling gate, where they perform like five columns of random noise.",
+      "categories": [
+        "cs.LG",
+        "q-fin.CP",
+        "q-fin.ST"
+      ],
+      "url": "https://arxiv.org/abs/2612.18797v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.18797v1",
+      "doi": null,
+      "year": 2026,
+      "published": "2026-12-11",
+      "discovered": "2026-12-14",
+      "matched_keywords": [
+        "momentum",
+        "walk-forward"
+      ],
+      "status": "queued",
+      "ingested_into": null,
+      "claude_summary": null,
+      "claude_suggested_action": null,
+      "dismissed_reason": null
+    },
+    {
+      "id": "openalex:W7250409487",
+      "source": "openalex",
+      "title": "Educational Investment, Resource Efficiency, and Learning Outcomes: An Integrative Review",
+      "authors": [
+        "Rizka Putri Susilo Ningrum",
+        "Benny Prasetya"
+      ],
+      "abstract": "Educational investment is fundamental to improving learning outcomes and fostering long-term human capital formation. Nevertheless, increased expenditure does not necessarily yield corresponding improvements in educational quality, particularly when financial, human, and infrastructural resources are allocated or utilised inefficiently. This study examines the relationship between educational resource efficiency and learning outcomes while identifying the principal factors associated with educational productivity. Adopting an Integrative Literature Review (ILR) approach, the study integrates empirical and conceptual evidence through structured literature searching, thematic analysis, and critical synthesis. The reviewed literature suggests that educational resource efficiency depends on strategic funding allocation, effective deployment of teaching personnel, appropriate infrastructure utilisation, and instructional practices supported by empirical evidence. Furthermore, variations in educational productivity are associated with teacher competence, instructional quality, institutional leadership, school governance, technological accessibility, and students' socioeconomic circumstances. These interrelated factors offer potential explanations for differences in learning outcomes across educational institutions operating with comparable levels of investment. Based on this synthesis, the study proposes an integrative conceptual framework linking educational investment, resource allocation, resource utilisation, educational productivity, and learning outcomes. The framework contributes to the economics of education by clarifying how institutional arrangements and contextual conditions may influence the transformation of educational resources into meaningful learning achievements and human capital formation. Overall, the synthesis underscores the importance of evidence-informed financing, efficient resource management, and equitable investment strategies for strengthening educational performance.",
+      "categories": [],
+      "url": "https://jurnal.staim-probolinggo.ac.id/iconihum/article/view/5212",
+      "pdf_url": null,
+      "doi": "10.46773/vjerek59",
+      "year": 2027,
+      "published": "2027-01-07",
+      "discovered": "2026-12-14",
+      "matched_keywords": [
+        "factor"
       ],
       "status": "queued",
       "ingested_into": null,
