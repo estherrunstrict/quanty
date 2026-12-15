@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-15T06:30:29.337091+09:00",
+  "generated_at": "2026-12-15T16:15:20.212048+09:00",
   "stats": {
-    "total": 525,
-    "queued": 443,
+    "total": 530,
+    "queued": 448,
     "summarized": 82,
     "ingested": 0,
     "dismissed": 0,
-    "last_gc_at": "2026-12-15T06:30:29.336985+09:00",
+    "last_gc_at": "2026-12-15T16:15:20.211920+09:00",
     "last_gc_removed": 0
   },
   "queue": [
@@ -15206,6 +15206,141 @@
       "year": 2027,
       "published": "2027-01-07",
       "discovered": "2026-12-14",
+      "matched_keywords": [
+        "factor"
+      ],
+      "status": "queued",
+      "ingested_into": null,
+      "claude_summary": null,
+      "claude_suggested_action": null,
+      "dismissed_reason": null
+    },
+    {
+      "id": "arxiv:2612.19974",
+      "source": "arxiv",
+      "title": "Multi-Period Portfolio Optimization via Spatio-Temporal Graph Attention Networks for Tactical Wealth Accumulation",
+      "authors": [
+        "Supriadi"
+      ],
+      "abstract": "Conventional graph-enhanced and hierarchical portfolio optimizers operate primarily in a myopic, single-period, self-financing setting that ignores ongoing investor cash inflows, remaining horizons, and trajectory-level wealth targets. Consequently, strategies tuned solely for next-period variance or Sharpe ratios often face compounding drag in bull markets or sequence-of-returns vulnerability near terminal dates. Intersecting computer science with complex economic ecosystems, we propose Multi-Period Spatio-Temporal Graph Attention Networks with Nested Clustered Optimization (Multi-Period ST-GAT-NCO) for tactical wealth accumulation across traditional banking-linked liquidity/credit channels, global capital markets, and decentralized cryptocurrency networks. To guarantee non-anticipative temporal integrity, we build a local Medallion Financial Data Lakehouse (Apache Parquet Bronze, Silver, Gold) spanning 13 global assets and macro benchmarks (2018-2025). Each month, a causal ST-GAT encoder learns spatial asset embeddings, expected returns, and modulated downside semi-covariances from point-in-time Gold tensors, feeding a two-stage NCO allocator conditioned on wealth funding ratio, horizon glidepath, VIX stress gates, asymmetric shortfall penalties, and a post-inflow routing anchor. Across a 72-month walk-forward test (2020-2025, \\$10,000 initial plus \\$500/month, 10 bps fee), the framework achieves \\$73,001.68 terminal wealth (12.55% IRR, 0.83 Sharpe; five-seed mean \\$73,509.25 $\\pm$ \\$1,161.27), outperforming Equal-Weight (\\$68,999.17), 60/40 (\\$65,737.81), and myopic ST-GAT-NCO (\\$65,974.35, 9.79% IRR) while cutting max drawdown (-22.40% to -18.70%) and Ulcer pain (35.9%) and more than doubling 36-month rolling goal attainment (43.2% vs. 18.9%).",
+      "categories": [
+        "q-fin.PM"
+      ],
+      "url": "https://arxiv.org/abs/2612.19974v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.19974v1",
+      "doi": null,
+      "year": 2026,
+      "published": "2026-12-12",
+      "discovered": "2026-12-15",
+      "matched_keywords": [
+        "walk-forward",
+        "drawdown"
+      ],
+      "status": "queued",
+      "ingested_into": null,
+      "claude_summary": null,
+      "claude_suggested_action": null,
+      "dismissed_reason": null
+    },
+    {
+      "id": "arxiv:2612.21695",
+      "source": "arxiv",
+      "title": "Probabilistic mid-price forecasting with relative order book representations",
+      "authors": [
+        "Peiguang Zhang",
+        "Heping Fang",
+        "Peng Yang"
+      ],
+      "abstract": "Probabilistic mid-price forecasting guides liquidity provision, yet differing price scales, depth, and static-quote rates complicate calibration across stocks. Existing workflows either leak unit mismatch or collapse spreads under adaptive scaling, while models entangle coordinates with bilateral history. To separate both effects, the Relative-state Limit Order Book predictor (RelaLOB) pairs relative coordinates with window attention and a bid-ask branch. Controlled ablations and score decompositions across six Shanghai panels show RelaLOB beats z-scores and individual benchmarks mostly by calibrating movement activity. Depth shares remain informative on static quotes, whereas branch gains favor training stocks and quieter sessions over 33 days. Contrasting NASDAQ regimes bound these mechanisms: static one-tick books favor linear logit, while wider spreads and slower clocks leave RelaLOB calibrating only activity. Forecasters should therefore match complexity to quote dynamics, separate movement from direction, and apply relative inputs to risk monitoring.",
+      "categories": [
+        "q-fin.TR"
+      ],
+      "url": "https://arxiv.org/abs/2612.21695v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.21695v1",
+      "doi": null,
+      "year": 2026,
+      "published": "2026-12-14",
+      "discovered": "2026-12-15",
+      "matched_keywords": [
+        "regime"
+      ],
+      "status": "queued",
+      "ingested_into": null,
+      "claude_summary": null,
+      "claude_suggested_action": null,
+      "dismissed_reason": null
+    },
+    {
+      "id": "arxiv:2612.20291",
+      "source": "arxiv",
+      "title": "The CDS-Bond Basis in Mature Markets and Implications for Russia",
+      "authors": [
+        "Egor S. Galkin"
+      ],
+      "abstract": "We study the CDS-bond basis, price discovery, news responses and hedging for US and European non-financial issuers over 2020--2026. The panel covers 51 issuers and 191 bonds; the main regression uses 31,187 bond-weeks. The sign of the basis depends on the benchmark curve: median swap-based bases are -44 bp in the US and -3 bp in Europe, versus -22 and -31 bp against government curves. Bond illiquidity is associated with a lower basis; the result weakens in a subsample without vendor-interpolated CDS quotes. CDS leads price discovery for 70--83% of issuers and responds faster than bonds to both positive and negative issuer news. A CS01-neutral hedge reduces credit P&L variance by 45%, expected shortfall by 33% and maximum drawdown by 40%, but lowers annual carry-adjusted returns from +97 to -7 bp. The paper also studies financial issuers and the offshore Russian CDS market and uses the estimates as benchmarks for the emerging domestic market.",
+      "categories": [
+        "q-fin.ST"
+      ],
+      "url": "https://arxiv.org/abs/2612.20291v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.20291v1",
+      "doi": null,
+      "year": 2026,
+      "published": "2026-12-12",
+      "discovered": "2026-12-15",
+      "matched_keywords": [
+        "drawdown"
+      ],
+      "status": "queued",
+      "ingested_into": null,
+      "claude_summary": null,
+      "claude_suggested_action": null,
+      "dismissed_reason": null
+    },
+    {
+      "id": "arxiv:2612.20289",
+      "source": "arxiv",
+      "title": "Hyperbolic Geometry of Correlation",
+      "authors": [
+        "Egor S. Galkin"
+      ],
+      "abstract": "We show that the correlation parameter admits the same hyperbolic-distance interpretation in the SABR stochastic-volatility model and in the Riemannian geometry of covariance matrices. In SABR, a line of fixed strike is an equidistant curve of a vertical geodesic. This gives an exact decomposition of Hagan's function and identifies the correlation dependence of the volatility smile with a hyperbolic isometry. The same relation between absolute correlation and hyperbolic distance holds for 2-by-2 positive definite covariance matrices. For a power-law family of volatility diffusions, we derive its Gaussian curvature and identify SABR as the unique case of nonzero constant curvature. In our experiments, geodesic averaging of covariance matrices understates realised risk, while Levenberg--Marquardt converges in fewer iterations than the natural gradient. Across 65,100 FX volatility smiles, the SABR exponent beta is not identified at tradable tolerances. The quotes favour a volatility elasticity near zero over SABR and the flat 3/2 model, but only at sub-basis-point precision. The maturity structure of the skew is closer to a power law than to mean reversion. A Lean formalization accompanies the paper. The computational code and data are available on request.",
+      "categories": [
+        "q-fin.ST",
+        "q-fin.MF"
+      ],
+      "url": "https://arxiv.org/abs/2612.20289v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.20289v1",
+      "doi": null,
+      "year": 2026,
+      "published": "2026-12-12",
+      "discovered": "2026-12-15",
+      "matched_keywords": [
+        "mean reversion"
+      ],
+      "status": "queued",
+      "ingested_into": null,
+      "claude_summary": null,
+      "claude_suggested_action": null,
+      "dismissed_reason": null
+    },
+    {
+      "id": "arxiv:2612.19173",
+      "source": "arxiv",
+      "title": "HardMonotonicRiskNet: A Cross-Horizon Monotonically Constrained Expert System for Credit Risk Assessment",
+      "authors": [
+        "Shuguang Xing"
+      ],
+      "abstract": "Nested-horizon credit risk assessment requires cumulative default probabilities to obey temporal containment: the predicted risk over a longer horizon must never fall below that over an embedded shorter horizon. Independent gradient-boosted trees and unconstrained multi-task neural networks frequently violate this logical constraint, while naive monotonic output layers applied to entangled representations struggle to separate transient short-term triggers from persistent credit deterioration. We propose HardMonotonicRiskNet, a monotonically constrained expert system that unifies structural compliance with horizon-specific representation learning. To process high-dimensional tabular inputs without parameter bloat, Direct Piecewise Linear Encoding (Direct PLE) preserves scalar feature structure and reduces first-layer parameter overhead relative to vectorized PLE. A tri-branch network regularized by Linear Centered Kernel Alignment (CKA) then disentangles shared baseline risk from short and long-horizon factors, feeding a Softplus-parameterized incremental head that enforces strict cross-horizon monotonicity by construction without post-hoc truncation and corresponds to a dynamic non-proportional odds model. Across strict out-of-time evaluations with multiple random seeds on Lending Club and a high-dimensional proprietary commercial credit dataset, HardMonotonicRiskNet outperforms deep multi-task baselines in discrimination, achieves the best results across all metrics on the proprietary dataset with statistically significant gains over tuned independent LightGBM across the long-term horizon, and surpasses LightGBM on the short-term Lending Club horizon, with zero monotonicity violations and low single-request CPU latency. Code repository: https://github.com/sgxing/HardMonotonicRiskNet.",
+      "categories": [
+        "q-fin.RM",
+        "cs.LG"
+      ],
+      "url": "https://arxiv.org/abs/2612.19173v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.19173v1",
+      "doi": null,
+      "year": 2026,
+      "published": "2026-12-09",
+      "discovered": "2026-12-15",
       "matched_keywords": [
         "factor"
       ],
