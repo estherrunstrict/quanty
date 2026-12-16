@@ -46,4 +46,71 @@ function renderInvestmentPanels(data) {
     `<span data-mode="${guideText(r.mode)}" title="${guideText(r.reason)}">${guideText(r.bot)} · ${r.mode === 'live' ? '조건 확인 후 실행' : r.mode === 'observe' ? '보유·관찰' : '페이퍼'}</span>`).join('') +
     `</div><p class="guide-footnote">자산배분: ${guide.allocation?.status === 'withheld' ? '보류' : '검증된 변경만 적용'} · ${guideText(guide.allocation?.reason)}</p>`;
   app.appendChild(ops);
+
+  const rv = data.risk_verification;
+  if (rv) {
+    const gr = rv.guardrails || {};
+    const ur = rv.unified_risk;
+    const ab = rv.ab_verification || {};
+    const rvSec = section(
+      'risk-verification',
+      '위험 통제 · 시스템 검증',
+      `배포 ${guideText(rv.rollout_date || '2026-12-16')} · 자동 증액·강제매도 차단 · 회귀 ${guideText(gr.regression_tests_passed || '')}건 통과`
+    );
+    const pills = [
+      gr.no_expand ? '예산 확대 차단 (NO_EXPAND)' : null,
+      gr.no_sell_prompts ? '자동 강제매도 없음 (NO_SELL)' : null,
+      `레버리지 상한 ${guideText(gr.max_leverage ?? 1.0)}x`,
+      `낙폭 회로차단 ${guideText(gr.dd_circuit_breaker || '10/15/20%')}`,
+      `킬 상한 ${guideText(gr.kill_cap_pct ?? -20)}% (중단 전용)`,
+      `적용 봇 ${(gr.upgraded_bots || []).length}개`,
+    ].filter(Boolean);
+    let html = '<div class="risk-pills">' + pills.map(p => `<span>${guideText(p)}</span>`).join('') + '</div>';
+    if (ur) {
+      const kpis = [
+        ['투자 / 총노출', `${fmt(ur.invested_pct)} / ${fmt(ur.gross_exposure_pct)}`],
+        ['최대 단일 종목', `${guideText(ur.largest_symbol || '-')} · ${fmt(ur.largest_symbol_pct)}`],
+        ['상위 2종목 합계', fmt(ur.top_two_pct)],
+        ['USD 환율 노출', fmt(ur.usd_exposure_pct)],
+        ['레버리지 / 3x', `${fmt(ur.leveraged_pct)} / ${fmt(ur.three_x_pct)}`],
+        ['위기 변동성 (ρ=0.8)', `${fmt(ur.crisis_annual_vol_pct)}/yr`],
+      ];
+      const stresses = [
+        ['최대 종목 -50% 충격', `${ur.stress_largest_minus_50_pct > 0 ? '+' : ''}${fmt(ur.stress_largest_minus_50_pct)}`],
+        ['상관 위험자산 -30% 충격', `${ur.stress_correlated_minus_30_pct > 0 ? '+' : ''}${fmt(ur.stress_correlated_minus_30_pct)}`],
+        ['USD/KRW 환율 -10% 충격', `${ur.stress_fx_minus_10_pct > 0 ? '+' : ''}${fmt(ur.stress_fx_minus_10_pct)}`],
+      ];
+      const flags = (ur.issues || []).length
+        ? '<div class="risk-flags"><strong>권고 점검 항목 (자동매도 없음):</strong> ' +
+          ur.issues.map(i => `<span>${guideText(i)}</span>`).join(' · ') + '</div>'
+        : '<div class="risk-flags risk-ok"><strong>통합 위험 장부:</strong> 모든 집중도·레버리지 기준 이내</div>';
+      html += `<div class="risk-grid">
+        <article class="risk-card">
+          <h3>통합 위험 장부 <small>수동 + 잔여 + 실거래 봇 합산 · 기준 ${guideText(ur.as_of || rv.verified_at || '미확인')}</small></h3>
+          <div class="risk-kpis">${kpis.map(([k, v]) => `<div><small>${guideText(k)}</small><strong>${guideText(v)}</strong></div>`).join('')}</div>
+          <div class="risk-stress">${stresses.map(([k, v]) => `<div><span>${guideText(k)}</span><strong>${guideText(v)}</strong></div>`).join('')}</div>
+          ${flags}
+        </article>
+      </div>`;
+    }
+    if ((ab.rows || []).length) {
+      html += `<div class="risk-ab">
+        <h3>전략별 A/B 백테스트 검증 <small>${guideText(ab.reviewed_at || '')} · ${guideText(ab.status || 'research_only')} (실전 승격 근거 아님)</small></h3>
+        <div class="guide-table-wrap"><table class="guide-table">
+          <thead><tr><th>전략</th><th>검증 스펙</th><th>구간</th><th>핵심 결과</th><th>2x 비용</th><th>운용 판단</th></tr></thead>
+          <tbody>${ab.rows.map(r => `<tr>
+            <td><strong>${guideText(r.bot)}</strong></td>
+            <td>${guideText(r.spec)}</td>
+            <td>${guideText(r.window)}</td>
+            <td>${guideText(r.headline)}</td>
+            <td>${guideText(r.cost_2x)}</td>
+            <td>${guideText(r.verdict)}</td>
+          </tr>`).join('')}</tbody>
+        </table></div>
+      </div>`;
+    }
+    html += '<p class="guide-footnote">위험 통제 패널은 읽기 전용 검증 정보이며 자동 주문을 실행하지 않습니다. 백테스트 수치는 연구 참고치이며 미래 수익을 보장하지 않습니다.</p>';
+    rvSec.innerHTML += html;
+    app.appendChild(rvSec);
+  }
 }
