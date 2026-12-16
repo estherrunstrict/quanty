@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-16T06:30:27.536097+09:00",
+  "generated_at": "2026-12-16T16:15:23.018109+09:00",
   "stats": {
-    "total": 532,
-    "queued": 450,
+    "total": 534,
+    "queued": 452,
     "summarized": 82,
     "ingested": 0,
     "dismissed": 0,
-    "last_gc_at": "2026-12-16T06:30:27.535980+09:00",
+    "last_gc_at": "2026-12-16T16:15:23.017998+09:00",
     "last_gc_removed": 0
   },
   "queue": [
@@ -15393,6 +15393,67 @@
       "discovered": "2026-12-16",
       "matched_keywords": [
         "factor"
+      ],
+      "status": "queued",
+      "ingested_into": null,
+      "claude_summary": null,
+      "claude_suggested_action": null,
+      "dismissed_reason": null
+    },
+    {
+      "id": "arxiv:2612.23417",
+      "source": "arxiv",
+      "title": "LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction",
+      "authors": [
+        "Namhyoung Kim",
+        "Jiwon Park",
+        "Yosep Na",
+        "Jae Wook Song"
+      ],
+      "abstract": "Modern neural architectures improve cross-sectional stock-return prediction, but their latent representations lack stable financial identities across stocks and dates. We propose LEXICON, an interpretable factor model in which prediction and explanation share one computation path. LEXICON comprises: (i) a frozen anchor dictionary of atomic financial concepts, expressed as natural-language propositions tied to market states observable at prediction time and embedded by a frozen language model; (ii) a temporal-cross-sectional encoder grounded using those observed states; and (iii) balanced Optimal Transport that composes anchors into factors. Each learned factor composition defines the factor's financial meaning and provides the weights used to compute stock-specific loadings. The systematic score thus decomposes exactly into factor- and anchor-level contributions, with a bounded idiosyncratic alpha reported separately. On CSI 300 and S&P 500, LEXICON attains the highest mean RankIC (0.0773 and 0.0128, respectively) among 11 baselines, as well as the highest gross annualized return and Sharpe ratio in both markets. Semantic audits show that anchor alignments agree with observed market states, and ablations and inference-time audits support the predictive roles of state grounding, balanced composition, and anchor identity.",
+      "categories": [
+        "cs.LG",
+        "q-fin.CP",
+        "q-fin.PM",
+        "q-fin.ST"
+      ],
+      "url": "https://arxiv.org/abs/2612.23417v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.23417v1",
+      "doi": null,
+      "year": 2026,
+      "published": "2026-12-14",
+      "discovered": "2026-12-16",
+      "matched_keywords": [
+        "factor",
+        "cross-sectional"
+      ],
+      "status": "queued",
+      "ingested_into": null,
+      "claude_summary": null,
+      "claude_suggested_action": null,
+      "dismissed_reason": null
+    },
+    {
+      "id": "arxiv:2612.23520",
+      "source": "arxiv",
+      "title": "Bayesian Computation and Monte Carlo Evaluation of Hysteretic Threshold Conditional Autoregressive Range Models",
+      "authors": [
+        "Edward M. H. Lin",
+        "Cathy W. S. Chen"
+      ],
+      "abstract": "We develop Bayesian computation for a Hysteretic Threshold Conditional Autoregressive Range (HTARR) model with Weibull innovations, in which distinct entry and exit thresholds produce path-dependent regime transitions. A blockwise MCMC sampler combines adaptive Metropolis-Hastings updates with direct sampling of the discrete delay parameter, accommodating the likelihood discontinuities induced by the thresholds and the positivity and stability constraints. Data-dependent threshold priors facilitate estimation, and joint posterior inference identifies regime assignments and quantifies uncertainty in the model parameters and multi-step forecasts. A Monte Carlo study with 500 replications evaluates estimation accuracy, credible-interval coverage, and regime classification under correct specification and misspecification. Under hysteresis, the fitted HTARR model reproduces the frequency and duration of regime switches more closely than a single-threshold model, which overstates the number of switches. Empirical applications to the daily ranges of the S&P 500 and TAIEX demonstrate that HTARR reduces excessive regime switching and improves forecasting accuracy relative to the benchmark models, particularly for the TAIEX.",
+      "categories": [
+        "stat.ME",
+        "q-fin.RM"
+      ],
+      "url": "https://arxiv.org/abs/2612.23520v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.23520v1",
+      "doi": null,
+      "year": 2026,
+      "published": "2026-12-15",
+      "discovered": "2026-12-16",
+      "matched_keywords": [
+        "regime"
       ],
       "status": "queued",
       "ingested_into": null,
