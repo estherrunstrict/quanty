@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-19T06:30:27.979982+09:00",
+  "generated_at": "2026-12-21T16:15:29.329871+09:00",
   "stats": {
-    "total": 537,
-    "queued": 455,
+    "total": 539,
+    "queued": 457,
     "summarized": 82,
     "ingested": 0,
     "dismissed": 0,
-    "last_gc_at": "2026-12-19T06:30:27.979881+09:00",
+    "last_gc_at": "2026-12-21T16:15:29.329777+09:00",
     "last_gc_removed": 0
   },
   "queue": [
@@ -15541,6 +15541,67 @@
       "discovered": "2026-12-17",
       "matched_keywords": [
         "factor"
+      ],
+      "status": "queued",
+      "ingested_into": null,
+      "claude_summary": null,
+      "claude_suggested_action": null,
+      "dismissed_reason": null
+    },
+    {
+      "id": "arxiv:2612.30728",
+      "source": "arxiv",
+      "title": "Building AI Agents for Nonstationary Environments in Finance and Beyond",
+      "authors": [
+        "Irene Aldridge"
+      ],
+      "abstract": "Many systems that learn to make a sequence of decisions by trial and error are built on the assumption that the world they act in does not change over time. Real data, such as stock market prices, routinely break this assumption. A common view is that a learner facing a changing world should update its beliefs as quickly as possible. We show that this view is incomplete: the right choice depends on whether the changes alter which decision is best, or only how good each decision is. We study this question in two settings. In a small simulated maze where the amount of randomness drifts over time but the best route never changes, cautious learners that average over long histories make the fewest costly mistakes, while fast-adapting learners make the most. In about eight and a half years of daily prices of a widely traded fund that follows five hundred large American companies, where the best decision does appear to change over time, the cautious learners lose money and only the learners that keep adapting earn a positive return. One of these adaptive learners is a new method we propose. It summarizes the recent behavior of the environment with a compact matrix factorization, keeps that summary consistent from one day to the next so that it does not jump around, and adds a measure of how much the recent behavior departs from the summary. In the fund application, it gained about twenty-two percent and had the smallest peak-to-trough loss of all strategies tested, although simply buying and holding the fund earned more. The results suggest a simple question practitioners can ask before choosing a learning method: does the change in my data reverse which action is best?",
+      "categories": [
+        "econ.EM",
+        "cs.GT",
+        "eess.SY",
+        "q-fin.PM"
+      ],
+      "url": "https://arxiv.org/abs/2612.30728v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.30728v1",
+      "doi": null,
+      "year": 2026,
+      "published": "2026-12-18",
+      "discovered": "2026-12-21",
+      "matched_keywords": [
+        "factor"
+      ],
+      "status": "queued",
+      "ingested_into": null,
+      "claude_summary": null,
+      "claude_suggested_action": null,
+      "dismissed_reason": null
+    },
+    {
+      "id": "arxiv:2612.30542",
+      "source": "arxiv",
+      "title": "FNUG: Factor-Neutral Update Gating for Anchored Option Hedging",
+      "authors": [
+        "Tenghan Zhong",
+        "Yuxuan Ouyang",
+        "Keyuan Wu"
+      ],
+      "abstract": "Daily option chains contain rich cross-sectional information, but classical delta-vega hedges summarize the market through only a few local sensitivities. Neural policies can exploit the broader quote set, but unconstrained policies may overtrade and depart from classical delta-vega controls. We propose Factor-Neutral Update Gating (FNUG), which learns controlled hedge-set updates around a least-squares delta-vega hedge (LSDeltaVega) from irregular sets of observed option-chain quotes. The learned quote-set state enters only through a bounded adjustment, projected toward the delta-vega null space and scaled by a trust gate. The objective penalizes both tail loss and anchor-relative underperformance, keeping the learned update accountable to the classical hedge. We evaluate FNUG on daily S&P 500 Index (SPX) option data from 2018-2025, using observed marks, spreads, and transaction costs across three liability families, cost levels, and random seeds. In the primary at-the-money (ATM) call setting, FNUG reduces $\\mathrm{CVaR}_{95}$ relative to LSDeltaVega by 16.9%, a gain that remains significant under a paired moving-block bootstrap. The same bootstrap test supports improvement over the plain anchored-residual QiaoResidual-LS baseline. Across all 27 liability-cost-seed settings, FNUG has lower $\\mathrm{CVaR}_{95}$ than LSDeltaVega. Against the strongest fixed implied-volatility (IV) grid comparator, IVGrid-HedgeSet, FNUG has lower $\\mathrm{CVaR}_{95}$ in 22/27 matched evaluations, with an average $\\mathrm{CVaR}_{95}$ difference of -0.0064 across matched settings. In the primary setting, FNUG also has lower trading cost and turnover than IVGrid-HedgeSet. Overall, the results support factor-neutral gated updating as a way to reduce hedging tail risk without relaxing classical delta-vega control.",
+      "categories": [
+        "q-fin.RM",
+        "q-fin.CP",
+        "stat.ML"
+      ],
+      "url": "https://arxiv.org/abs/2612.30542v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.30542v1",
+      "doi": null,
+      "year": 2026,
+      "published": "2026-12-18",
+      "discovered": "2026-12-21",
+      "matched_keywords": [
+        "factor",
+        "cross-sectional",
+        "transaction cost"
       ],
       "status": "queued",
       "ingested_into": null,
