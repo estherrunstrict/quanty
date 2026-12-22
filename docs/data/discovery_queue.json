@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-22T06:30:45.506645+09:00",
+  "generated_at": "2026-12-22T16:15:21.501781+09:00",
   "stats": {
-    "total": 539,
-    "queued": 457,
+    "total": 540,
+    "queued": 458,
     "summarized": 82,
     "ingested": 0,
     "dismissed": 0,
-    "last_gc_at": "2026-12-22T06:30:45.506503+09:00",
+    "last_gc_at": "2026-12-22T16:15:21.501661+09:00",
     "last_gc_removed": 0
   },
   "queue": [
@@ -15602,6 +15602,34 @@
         "factor",
         "cross-sectional",
         "transaction cost"
+      ],
+      "status": "queued",
+      "ingested_into": null,
+      "claude_summary": null,
+      "claude_suggested_action": null,
+      "dismissed_reason": null
+    },
+    {
+      "id": "arxiv:2612.33512",
+      "source": "arxiv",
+      "title": "Firms Are Portfolios: Measuring Corporate Diversification with Language-Model Representations",
+      "authors": [
+        "Marcus Gawronsky",
+        "Chun-Sung Huang"
+      ],
+      "abstract": "We develop a geometric theory of corporate diversification when a firm's latent activities are proxied by the spherical distribution of language-model representations of its news articles. Under isotropic threshold shocks, consolidated firm variance depends solely on the arcsine kernel mean embedding (declining linearly with pairwise geodesic breadth, nesting the Herfindahl-Hirschman index on orthogonal activities, and requiring no optimal transport) and extends directly to anisotropic factor covariances. Across 100 U.S.-listed equities over 2016-2026, wider pre-2023 news breadth predicts lower idiosyncratic variance alongside sector, volume, and topic controls under Qwen3 and TF-IDF representations, though significance varies across encoder families. Within firms, breadth slopes depend on control timing: strictly lagged controls yield negative quarterly slopes ($t = -2.70$ to $-2.89$), whereas contemporaneous volume controls attenuate lagged breadth and firm-to-market reporting convergence absorbs contemporaneous four-quarter changes. Greater distance from the market shifts risk from common factors into firm-specific variance: in refitted 2023-2026 regressions, doubling the news-implied market gap lowers systematic variance share by 12.9 percentage points uncontrolled, attenuates to 3.46 points (95% interval spanning zero) once sector, foreign-listing, volume, and prior-share controls enter, and sharpens to 6.08 points once prior market beta enters as well. Frozen 2016-2022 slopes preserve cross-sectional rankings (demeaned $R^2_{\\mathrm{OOS}} = 25.9\\%$) while missing the post-2022 shift in average factor shares. Pairing news factors with prior return covariances recovers 23.6% of 2023-2026 log systematic variance, though prior return variances still dominate cross-sectional variance levels.",
+      "categories": [
+        "q-fin.RM"
+      ],
+      "url": "https://arxiv.org/abs/2612.33512v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.33512v1",
+      "doi": null,
+      "year": 2026,
+      "published": "2026-12-20",
+      "discovered": "2026-12-22",
+      "matched_keywords": [
+        "factor",
+        "cross-sectional"
       ],
       "status": "queued",
       "ingested_into": null,
