@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-24T06:30:31.159547+09:00",
+  "generated_at": "2026-12-24T16:15:20.678730+09:00",
   "stats": {
-    "total": 541,
-    "queued": 459,
+    "total": 542,
+    "queued": 460,
     "summarized": 82,
     "ingested": 0,
     "dismissed": 0,
-    "last_gc_at": "2026-12-24T06:30:31.159448+09:00",
+    "last_gc_at": "2026-12-24T16:15:20.678609+09:00",
     "last_gc_removed": 0
   },
   "queue": [
@@ -15657,6 +15657,43 @@
       "year": 2026,
       "published": "2026-12-22",
       "discovered": "2026-12-23",
+      "matched_keywords": [
+        "regime"
+      ],
+      "status": "queued",
+      "ingested_into": null,
+      "claude_summary": null,
+      "claude_suggested_action": null,
+      "dismissed_reason": null
+    },
+    {
+      "id": "arxiv:2612.39317",
+      "source": "arxiv",
+      "title": "DeepCreditBench: A Benchmark for Corporate Credit Risk Assessment",
+      "authors": [
+        "Xiangyu Li",
+        "Shuping Li",
+        "Xuan Yao",
+        "Xiaoni Wang",
+        "Yuxuan Tan",
+        "Yi Zhou",
+        "Xiaoluan Liu",
+        "Kelvin J. L. Koa",
+        "Fengbin Zhu",
+        "Ke-Wei Huang"
+      ],
+      "abstract": "Corporate credit assessment informs lending and investment decisions. Strong performance on individual financial tasks does not establish whether models can form and justify credit judgments across business environments. We introduce DeepCreditBench, a benchmark grounded in corporate credit practice. Its TriCredit framework organizes three complementary tiers: multi-horizon default prediction, cross-environment evaluation, and analytical credit report generation. The benchmark contains 84,305 training and test instances across 30 economies, 11 industries, and three macroeconomic regimes. Industry-appropriate features and explicit transfer scenarios connect the tasks to credit practice. We assess default judgments against observed events and compare probability of default (PD) estimates and ratings with model-based references from the Credit Research Initiative at the National University of Singapore (NUS-CRI). We evaluate five supervised machine learning baselines and ten large language models (LLMs), with zero-shot prompting for the main LLM evaluation. Zero-shot LLMs achieve ROC-AUCs of 0.755-0.804 on balanced default prediction tests, yet seven of ten detect fewer than a quarter of defaults at a 0.5 threshold. Transfer performance varies with the target environment and the availability of local training labels. In credit reports, the best exact agreement with NUS-CRI letter grades is 35.71%, compared with 27.00% for a constant BBB prediction. For rating migration, no model beats a constant downgrade prediction on this default-enriched sample. Predicted PDs often diverge from the reference values. These findings motivate evaluating quantitative credit judgments and their supporting explanations through complementary tasks. The data and code will be made publicly available.",
+      "categories": [
+        "q-fin.RM",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "url": "https://arxiv.org/abs/2612.39317v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39317v1",
+      "doi": null,
+      "year": 2026,
+      "published": "2026-12-22",
+      "discovered": "2026-12-24",
       "matched_keywords": [
         "regime"
       ],
