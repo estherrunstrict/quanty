@@ -1,30 +1,30 @@
 {
-  "updated_at": "2026-12-25 16:15 KST",
+  "updated_at": "2026-12-26 06:30 KST",
   "portfolio": {
     "total_value_krw": 108010491,
     "original_deposit_krw": 75714217.0,
-    "total_profit_krw": -18022671,
-    "total_profit_pct": -23.8,
+    "total_profit_krw": -18040786,
+    "total_profit_pct": -23.83,
     "cash_krw": 6952360,
     "cash_usd": 1772.34,
     "unsettled_us_sell_krw": 15763166,
     "upbit_krw": 10513276,
     "exchange_rate": 1338.2,
     "exchange_rate_quality": "verified",
-    "realized_krw": -14974524,
+    "realized_krw": -14977661,
     "realized_native": {
-      "krw": -2479242.27,
+      "krw": -2482378.75,
       "usd": -9337.38
     },
-    "unrealized_krw": -3048147,
+    "unrealized_krw": -3063125,
     "unrealized_native": {
-      "krw": -2089259.66,
+      "krw": -2104237.97,
       "usd": -716.55
     }
   },
   "meta": {
-    "timestamp": "2026-12-25T16:15:25.618123+09:00",
-    "kst": "2026-12-25 16:15 KST",
+    "timestamp": "2026-12-26T06:30:57.016127+09:00",
+    "kst": "2026-12-26 06:30 KST",
     "equity_start": "2026-01-01"
   },
   "strategies": [
@@ -34,10 +34,10 @@
       "currency": "KRW",
       "mode": "live",
       "value": 10513276.44044811,
-      "profit": 14978.312865566928,
+      "profit": 0.0,
       "budget": 10513276.44,
-      "is_holding": true,
-      "total_trades": 45,
+      "is_holding": false,
+      "total_trades": 46,
       "winning_trades": 21,
       "allocation": 0.3,
       "last_run": "2026-12-25",
@@ -48,23 +48,23 @@
         "ma_period": 5,
         "equity_days": 100
       },
-      "stale_hours": 5.973894482188754,
-      "unrealized_profit": 14978.312865566928,
-      "realized_profit_ytd": 743336.84,
-      "realized_trades": 45,
+      "stale_hours": 0.5115612624751197,
+      "unrealized_profit": 0,
+      "realized_profit_ytd": 740200.36,
+      "realized_trades": 46,
       "wins_ytd": 21,
-      "losses_ytd": 24,
-      "win_rate_pct": 46.7,
+      "losses_ytd": 25,
+      "win_rate_pct": 45.7,
       "mdd_pct": null,
       "realized_source": "upbit",
-      "cycles_ytd": 45,
-      "total_pl_ytd": 758315.1528655669,
-      "profit_rate_ytd_pct": 7.21,
-      "stale_weekday_hours": 5.97,
+      "cycles_ytd": 46,
+      "total_pl_ytd": 740200.36,
+      "profit_rate_ytd_pct": 7.04,
+      "stale_weekday_hours": 0.51,
       "is_stale": false,
       "stale_limit_hours": 36.0,
       "budget_basis": "account",
-      "cost_basis": 10498298.13,
+      "cost_basis": 10513276.44,
       "cost_basis_basis": "derived",
       "profit_rate_basis": "budget",
       "backtest": {
@@ -94,7 +94,7 @@
         "target_ticker": "139220",
         "rebalance_day": false
       },
-      "stale_hours": 7.251189886861377,
+      "stale_hours": 21.509924065205787,
       "timestamp": "2026-12-25T09:00:21.241126+09:00",
       "unrealized_profit": 0,
       "realized_profit_ytd": -1246635.0,
@@ -107,7 +107,7 @@
       "cycles_ytd": 2,
       "total_pl_ytd": -1246635.0,
       "profit_rate_ytd_pct": null,
-      "stale_weekday_hours": 7.25,
+      "stale_weekday_hours": 14.99,
       "is_stale": false,
       "stale_limit_hours": 36.0,
       "backtest": {
@@ -154,7 +154,7 @@
         "signal": "\ud83d\udfe1 Bullish (3/4)",
         "regime": ""
       },
-      "stale_hours": 2417.7502545095813,
+      "stale_hours": 2432.0089886762034,
       "timestamp": "2026-09-15T22:30:24.608895",
       "unrealized_profit": -563.85,
       "realized_profit_ytd": 1379.86,
@@ -168,7 +168,7 @@
       "total_pl_ytd": 816.01,
       "profit_rate_ytd_pct": 7.63,
       "unrealized_drift_at_mtm": 0.0,
-      "stale_weekday_hours": 1745.75,
+      "stale_weekday_hours": 1753.49,
       "is_stale": true,
       "stale_limit_hours": 36.0,
       "profit_rate_basis": "budget",
@@ -191,7 +191,7 @@
       "mode": "live",
       "value": 4148.04,
       "cost_basis": 4060.32,
-      "cash": 6986.153982212128,
+      "cash": 6952.395675354493,
       "profit": 87.72,
       "holdings": [
         {
@@ -202,7 +202,7 @@
           "current_price": 345.67,
           "profit": 87.72,
           "profit_rate": 2.16,
-          "profit_krw": 85131.71192265625,
+          "profit_krw": 117736.81693300782,
           "live_price": 345.67,
           "mark_to_market": true,
           "name": "\uc560\ud50c"
@@ -215,8 +215,8 @@
         "regime": "TIGHTENING",
         "is_holding": true
       },
-      "stale_hours": 16.744810687568453,
-      "timestamp": "2026-12-24T23:30:43.918039",
+      "stale_hours": 7.003676294154591,
+      "timestamp": "2026-12-25T23:30:43.338121",
       "unrealized_profit": 87.72,
       "realized_profit_ytd": -8875.77,
       "realized_trades": 35,
@@ -228,8 +228,8 @@
       "cycles_ytd": 35,
       "total_pl_ytd": -8788.05,
       "profit_rate_ytd_pct": -26.33,
-      "unrealized_drift_at_mtm": 23.88,
-      "stale_weekday_hours": 16.74,
+      "unrealized_drift_at_mtm": -0.0,
+      "stale_weekday_hours": 0.48,
       "is_stale": false,
       "stale_limit_hours": 36.0,
       "profit_rate_basis": "budget",
@@ -274,8 +274,8 @@
         "mode_label": "offensive",
         "rebalance_day": false
       },
-      "stale_hours": 16.73630682296223,
-      "timestamp": "2026-12-24T23:31:14.821101",
+      "stale_hours": 6.995379840665393,
+      "timestamp": "2026-12-25T23:31:13.601098",
       "unrealized_profit": -240.42,
       "realized_profit_ytd": -816.29,
       "realized_trades": 4,
@@ -287,8 +287,8 @@
       "cycles_ytd": 4,
       "total_pl_ytd": -1056.71,
       "profit_rate_ytd_pct": -3.17,
-      "unrealized_drift_at_mtm": 181.43,
-      "stale_weekday_hours": 16.74,
+      "unrealized_drift_at_mtm": 0.0,
+      "stale_weekday_hours": 0.48,
       "is_stale": false,
       "stale_limit_hours": 36.0,
       "profit_rate_basis": "budget",
@@ -385,7 +385,7 @@
             "reason": "killswitch_liquidation"
           }
         ],
-        "stale_hours": 2551.2322796155345,
+        "stale_hours": 2565.4910136944054,
         "unrealized_profit": -1471315.0,
         "realized_profit_ytd": -1863460.0,
         "realized_trades": 92,
@@ -405,7 +405,7 @@
             "broker_quantity": 0,
             "reported_at": "2026-09-10T09:01:12.612669+09:00",
             "closed_at": "2026-09-22T10:15:04+09:00",
-            "verified_at": "2026-12-25T16:15:28.635180+09:00",
+            "verified_at": "2026-12-26T06:31:01.636320+09:00",
             "reason": "closed_after_report_and_absent_from_broker",
             "reported_holding": {
               "ticker": "091170",
@@ -425,7 +425,7 @@
             "broker_quantity": 0,
             "reported_at": "2026-09-10T09:01:12.612669+09:00",
             "closed_at": "2026-09-22T10:15:04+09:00",
-            "verified_at": "2026-12-25T16:15:28.635180+09:00",
+            "verified_at": "2026-12-26T06:31:01.636320+09:00",
             "reason": "closed_after_report_and_absent_from_broker",
             "reported_holding": {
               "ticker": "144600",
@@ -445,7 +445,7 @@
             "broker_quantity": 0,
             "reported_at": "2026-09-10T09:01:12.612669+09:00",
             "closed_at": "2026-09-22T10:15:04+09:00",
-            "verified_at": "2026-12-25T16:15:28.635180+09:00",
+            "verified_at": "2026-12-26T06:31:01.636320+09:00",
             "reason": "closed_after_report_and_absent_from_broker",
             "reported_holding": {
               "ticker": "305720",
@@ -481,9 +481,9 @@
         "heat": 0,
         "dd": -0.9450762323945299,
         "open_positions": 0,
-        "timestamp": "2026-12-24T09:31:35.039397-05:00",
+        "timestamp": "2026-12-25T09:31:34.516908-05:00",
         "closed_positions": [],
-        "stale_hours": 16.728675391740268,
+        "stale_hours": 6.987584812508689,
         "unrealized_profit": 0,
         "realized_profit_ytd": -808.37,
         "realized_trades": 32,
@@ -538,11 +538,11 @@
         "kr": {},
         "us": {}
       },
-      "stale_hours": 2551.2322796155345,
+      "stale_hours": 2565.4910136944054,
       "realized_trades": 124,
       "cycles_ytd": 124,
       "mdd_pct": null,
-      "stale_weekday_hours": 1831.23,
+      "stale_weekday_hours": 1838.97,
       "is_stale": true,
       "stale_limit_hours": 36.0,
       "backtest_kr": {
@@ -581,8 +581,8 @@
         "regime": "BEARISH",
         "exposure": "REDUCE_EXPOSURE",
         "confidence": 60,
-        "breadth_score": 42.8,
-        "uptrend_score": 35.2,
+        "breadth_score": 45.9,
+        "uptrend_score": 51.4,
         "top_probability": 0,
         "ftd_active": false,
         "screener_candidates": [
@@ -752,8 +752,8 @@
         "trend_pass_count": 19,
         "vcp_count": 5
       },
-      "stale_hours": 16.721857433716455,
-      "timestamp": "2026-12-24T23:32:06.844202",
+      "stale_hours": 6.98081187831031,
+      "timestamp": "2026-12-25T23:32:06.050100",
       "unrealized_profit": 0,
       "realized_profit_ytd": -216.81,
       "realized_trades": 1,
@@ -765,7 +765,7 @@
       "cycles_ytd": 1,
       "total_pl_ytd": -216.81,
       "profit_rate_ytd_pct": -0.65,
-      "stale_weekday_hours": 16.72,
+      "stale_weekday_hours": 0.46,
       "is_stale": false,
       "stale_limit_hours": 36.0,
       "profit_rate_basis": "budget",
@@ -2290,7 +2290,7 @@
       ],
       [
         "2026-12-25",
-        758315.15
+        740200.36
       ]
     ],
     "korea_etf": [
@@ -10242,7 +10242,7 @@
       ],
       [
         "2026-12-25",
-        -14974524.19
+        -14977660.67
       ]
     ],
     "unrealized": [
@@ -11108,7 +11108,7 @@
       ],
       [
         "2026-12-25",
-        -3048146.87
+        -3063125.18
       ]
     ],
     "total": [
@@ -11974,29 +11974,29 @@
       ],
       [
         "2026-12-25",
-        -18022671.05
+        -18040785.85
       ]
     ]
   },
   "realized_pl": {
-    "_updated": "2026-12-25T16:15:15+09:00",
+    "_updated": "2026-12-26T06:30:18+09:00",
     "_year": 2026,
     "_source_mode": "both",
-    "_total_krw": -2366758.16,
+    "_total_krw": -2369894.64,
     "_total_usd": -9337.38,
     "strategies": {
       "BTC_VB": {
         "currency": "KRW",
-        "realized_ytd": 743336.84,
-        "trades_ytd": 45,
+        "realized_ytd": 740200.36,
+        "trades_ytd": 46,
         "wins_ytd": 21,
-        "losses_ytd": 24,
-        "win_rate_pct": 46.7,
+        "losses_ytd": 25,
+        "win_rate_pct": 45.7,
         "mdd_pct": null,
         "last_trade": {
           "ticker": "KRW-BTC",
           "exit_date": "2026-12-31T23:59:59+09:00",
-          "pnl": 35396.99240386597
+          "pnl": 35247.63621889296
         },
         "source": "upbit"
       },
@@ -12087,11 +12087,43 @@
       }
     },
     "_errors": [
-      "upbit: bot state says 45 closed trades, Upbit API shows 46 sells in 2026 (58 buys). State file wins \u2014 consider running the bot to reconcile."
+      "upbit: bot state says 46 closed trades, Upbit API shows 47 sells in 2026 (58 buys). State file wins \u2014 consider running the bot to reconcile."
     ],
     "_kis_error": false
   },
   "feed": [
+    {
+      "type": "signal",
+      "title": "LONG Signal Active",
+      "body": "Step 3: Close \u2265 MA(5) \u2192 LONG signal active.",
+      "source": "VB_Strategy",
+      "timestamp": "2026-12-26 06:01:25",
+      "bot": "btc_vb"
+    },
+    {
+      "type": "signal",
+      "title": "Target Set",
+      "body": "Step 4: Breakout target = \u20a966,735,000 + 0.4 \u00d7 \u20a93,118,143 = \u20a967,982,257",
+      "source": "VB_Strategy",
+      "timestamp": "2026-12-26 06:01:25",
+      "bot": "btc_vb"
+    },
+    {
+      "type": "trade_sell",
+      "title": "Sell Executed",
+      "body": "SELL 0.04680825 BTC at ~\u20a966,673,000 | PnL: \u20a9-3,136",
+      "source": "VB_Strategy",
+      "timestamp": "2026-12-26 06:00:15",
+      "bot": "btc_vb"
+    },
+    {
+      "type": "session",
+      "title": "Daily Run Started",
+      "body": "BTC VB Strategy \u2014 Daily Run 2026-12-26",
+      "source": "VB_Strategy",
+      "timestamp": "2026-12-26 06:00:09",
+      "bot": "btc_vb"
+    },
     {
       "type": "trade_buy",
       "title": "Market Buy Filled",
@@ -12299,47 +12331,15 @@
       "source": "VB_Strategy",
       "timestamp": "2026-12-22 06:00:07",
       "bot": "btc_vb"
-    },
-    {
-      "type": "signal",
-      "title": "No Breakout Today",
-      "body": "No breakout within 1433 minutes. Target was \u20a964,463,771",
-      "source": "VB_Strategy",
-      "timestamp": "2026-12-22 05:54:47",
-      "bot": "btc_vb"
-    },
-    {
-      "type": "session",
-      "title": "Session Complete",
-      "body": "Done.",
-      "source": "VB_Strategy",
-      "timestamp": "2026-12-22 05:54:47",
-      "bot": "btc_vb"
-    },
-    {
-      "type": "signal",
-      "title": "LONG Signal Active",
-      "body": "Step 3: Close \u2265 MA(5) \u2192 LONG signal active.",
-      "source": "VB_Strategy",
-      "timestamp": "2026-12-21 06:01:09",
-      "bot": "btc_vb"
-    },
-    {
-      "type": "signal",
-      "title": "Target Set",
-      "body": "Step 4: Breakout target = \u20a963,334,000 + 0.4 \u00d7 \u20a92,824,429 = \u20a964,463,771",
-      "source": "VB_Strategy",
-      "timestamp": "2026-12-21 06:01:09",
-      "bot": "btc_vb"
     }
   ],
-  "mark_to_market_at": "2026-12-25 16:15 KST",
+  "mark_to_market_at": "2026-12-26 06:30 KST",
   "accounts": {
     "toss": {
       "total_krw": 228302413.52,
       "cash_krw": 60311.05,
       "holdings_krw": 228242102.47,
-      "as_of": "2026-12-25T16:15:10+09:00",
+      "as_of": "2026-12-26T06:30:14+09:00",
       "stale": false,
       "usable": true,
       "age_hours": 0.01,
@@ -12384,7 +12384,7 @@
       "total_krw": 97497214.95,
       "cash_krw": 25087271.39,
       "stock_krw": 72409943.56,
-      "as_of": "2026-12-25 16:15 KST",
+      "as_of": "2026-12-26 06:30 KST",
       "stale": false,
       "quality_status": "verified",
       "kr_stock_krw": 2372985.0,
@@ -12407,21 +12407,21 @@
     },
     "upbit": {
       "total_krw": 10513276.0,
-      "cash_krw": 0.0,
-      "position_krw": 10513276.0,
+      "cash_krw": 10513276.0,
+      "position_krw": 0.0,
       "as_of": "2026-12-25",
       "stale": false,
-      "is_holding": true,
-      "age_days": 0.68,
+      "is_holding": false,
+      "age_days": 1.27,
       "quality_status": "verified"
     },
     "cma": {
-      "total_krw": 155114619.0,
-      "cash_krw": 155114619.0,
-      "krw_cash_krw": 155114619.0,
+      "total_krw": 155125773.0,
+      "cash_krw": 155125773.0,
+      "krw_cash_krw": 155125773.0,
       "stock_krw": 0.0,
       "label": "KIS CMA",
-      "as_of": "2026-12-25T16:15:28.984569+09:00",
+      "as_of": "2026-12-26T06:31:08.605941+09:00",
       "stale": false,
       "quality_status": "verified"
     }
@@ -12643,7 +12643,7 @@
         "broker_quantity": 0,
         "reported_at": "2026-09-10T09:01:12.612669+09:00",
         "closed_at": "2026-09-22T10:15:04+09:00",
-        "verified_at": "2026-12-25T16:15:28.635180+09:00",
+        "verified_at": "2026-12-26T06:31:01.636320+09:00",
         "reason": "closed_after_report_and_absent_from_broker"
       },
       {
@@ -12653,7 +12653,7 @@
         "broker_quantity": 0,
         "reported_at": "2026-09-10T09:01:12.612669+09:00",
         "closed_at": "2026-09-22T10:15:04+09:00",
-        "verified_at": "2026-12-25T16:15:28.635180+09:00",
+        "verified_at": "2026-12-26T06:31:01.636320+09:00",
         "reason": "closed_after_report_and_absent_from_broker"
       },
       {
@@ -12663,19 +12663,19 @@
         "broker_quantity": 0,
         "reported_at": "2026-09-10T09:01:12.612669+09:00",
         "closed_at": "2026-09-22T10:15:04+09:00",
-        "verified_at": "2026-12-25T16:15:28.635180+09:00",
+        "verified_at": "2026-12-26T06:31:01.636320+09:00",
         "reason": "closed_after_report_and_absent_from_broker"
       }
     ]
   },
   "allocation": {
     "as_of": "2026-10-10T08:20:04",
-    "age_hours": 1831.92,
+    "age_hours": 1846.18,
     "stale": true,
     "applied": true,
     "applied_at": "2026-10-10T08:20:04",
     "policy_version": "v2-fleet-etf-equal-weight",
-    "capital_krw": 491427523.47,
+    "capital_krw": 491438677.47,
     "capital_as_of": "2026-12-25 06:30 KST",
     "capital_basis": "measured+external",
     "fx": 1338.2,
@@ -12690,7 +12690,7 @@
     },
     "level0": {
       "manual_krw": 207010789.95,
-      "residual_krw": 284416733.52
+      "residual_krw": 284427887.52
     },
     "level1": {
       "X": 0.8,
@@ -12705,9 +12705,9 @@
     },
     "level2": {
       "N": 5,
-      "exposure_budget_krw": 393142018.78,
-      "per_bot_krw": 37226245.77,
-      "fleet_pool_krw": 186131228.83,
+      "exposure_budget_krw": 393150941.98,
+      "per_bot_krw": 37228030.41,
+      "fleet_pool_krw": 186140152.03,
       "fleet_recalled": false,
       "roster": [
         "jd_strategy",
@@ -12737,7 +12737,7 @@
         "drift_krw": 0.0,
         "ramped": false,
         "held_by_band": true,
-        "uncapped_krw": 37226245.77,
+        "uncapped_krw": 37228030.41,
         "limited_by": "band",
         "ramp_factor": null,
         "runs_to_target": null,
@@ -12757,7 +12757,7 @@
         "drift_krw": 0.0,
         "ramped": false,
         "held_by_band": true,
-        "uncapped_krw": 37226245.77,
+        "uncapped_krw": 37228030.41,
         "limited_by": "band",
         "ramp_factor": null,
         "runs_to_target": null,
@@ -12777,7 +12777,7 @@
         "drift_krw": 0.0,
         "ramped": false,
         "held_by_band": true,
-        "uncapped_krw": 37226245.77,
+        "uncapped_krw": 37228030.41,
         "limited_by": "band",
         "ramp_factor": null,
         "runs_to_target": null,
@@ -12797,7 +12797,7 @@
         "drift_krw": 0.0,
         "ramped": false,
         "held_by_band": true,
-        "uncapped_krw": 37226245.77,
+        "uncapped_krw": 37228030.41,
         "limited_by": "band",
         "ramp_factor": null,
         "runs_to_target": null,
@@ -12817,7 +12817,7 @@
         "drift_krw": 0.0,
         "ramped": false,
         "held_by_band": true,
-        "uncapped_krw": 37226245.77,
+        "uncapped_krw": 37228030.41,
         "limited_by": "band",
         "ramp_factor": null,
         "runs_to_target": null,
@@ -12941,14 +12941,14 @@
     ]
   },
   "totals": {
-    "investments_krw": 491427523.47,
-    "bots_krw": 104154532.08,
+    "investments_krw": 491438677.47,
+    "bots_krw": 93641256.08,
     "manual_krw": 207010789.95,
-    "cash_krw": 180262201.44,
+    "cash_krw": 190786631.44,
     "split_pct": {
-      "bots": 21.19,
+      "bots": 19.05,
       "manual": 42.12,
-      "cash": 36.68
+      "cash": 38.82
     },
     "reconciliation_gap_krw": 0.0,
     "reconciliation_gap_pct": 0.0,
@@ -12957,7 +12957,7 @@
     "unreported_bot_positions_krw": 0.0,
     "bots_breakdown": {
       "kis_krw": 72409943.56,
-      "upbit_krw": 10513276.0,
+      "upbit_krw": 0.0,
       "toss_krw": 21231312.52
     },
     "manual_breakdown": {
@@ -12967,7 +12967,7 @@
     "cash_breakdown": {
       "kis_krw": 25087271.39,
       "toss_krw": 60311.05,
-      "upbit_idle_krw": 0.0
+      "upbit_idle_krw": 10513276.0
     },
     "fx_rate": 1338.2,
     "fx_quality_status": "verified"
@@ -13020,7 +13020,7 @@
   },
   "investment_guidance": {
     "objective": "\uc7a5\uae30 \ubcf5\ub9ac \uc131\uc7a5\uacfc \ud070 \uc190\uc2e4 \uc81c\ud55c",
-    "generated_at": "2026-12-25 16:15 KST",
+    "generated_at": "2026-12-26 06:30 KST",
     "residual_decision": "\ubcf4\uc720\u00b7\uad00\ucc30, \uccad\uc0b0\uc740 \ubcc4\ub3c4 \uacb0\uc815",
     "watch_quality": "verified",
     "watch": [
@@ -13086,7 +13086,7 @@
         "ticker": "GOOGL",
         "name": "\uc54c\ud30c\ubcb3 A",
         "value_krw": 149733365.88,
-        "weight_pct": 30.469063845411725,
+        "weight_pct": 30.468372300456654,
         "pl_krw": -36904799.57,
         "recovery_needed_pct": 24.647011274411888,
         "direction": "\uc9d1\uc911\ub3c4 \ucd95\uc18c \uac80\ud1a0",
@@ -13103,7 +13103,7 @@
         "ticker": "018120",
         "name": "\uc9c4\ub85c\ubc1c\ud6a8",
         "value_krw": 34419000.0,
-        "weight_pct": 7.003881214663216,
+        "weight_pct": 7.003722250188807,
         "pl_krw": -6356390.0,
         "recovery_needed_pct": 18.467677736134114,
         "direction": "\ubc30\ub2f9\u00b7\ud604\uae08\ud750\ub984 \ud655\uc778",
@@ -13120,7 +13120,7 @@
         "ticker": "TSLA",
         "name": "\ud14c\uc2ac\ub77c",
         "value_krw": 13791370.65,
-        "weight_pct": 2.806389547052286,
+        "weight_pct": 2.806325851477552,
         "pl_krw": -1386357.65,
         "recovery_needed_pct": 10.052355818600244,
         "direction": "\uc2e4\uc801 \ud655\uc778 \ud6c4 \ud310\ub2e8",
@@ -13137,7 +13137,7 @@
         "ticker": "NKE",
         "name": "\ub098\uc774\ud0a4",
         "value_krw": 8775453.41,
-        "weight_pct": 1.7857065367515401,
+        "weight_pct": 1.7856660072376371,
         "pl_krw": -4403304.65,
         "recovery_needed_pct": 50.17751726631297,
         "direction": "\ud68c\ubcf5 \uc99d\uac70 \uad00\ucc30",
@@ -13154,7 +13154,7 @@
         "ticker": "463050",
         "name": "TIME K\ubc14\uc774\uc624\uc561\ud2f0\ube0c",
         "value_krw": 291600.0,
-        "weight_pct": 0.059337335837641815,
+        "weight_pct": 0.05933598908030611,
         "pl_krw": -252955.0,
         "recovery_needed_pct": 86.74725651577504,
         "direction": "\uc791\uc740 \uc794\uc5ec \ud3ec\uc9c0\uc158 \uc815\ub9ac \uac80\ud1a0",
@@ -13254,7 +13254,7 @@
     ]
   },
   "risk_verification": {
-    "verified_at": "2026-12-25 16:15 KST",
+    "verified_at": "2026-12-26 06:30 KST",
     "rollout_date": "2026-12-18",
     "guardrails": {
       "no_expand": true,
@@ -13274,21 +13274,21 @@
       "regression_tests_passed": 903
     },
     "unified_risk": {
-      "as_of": "2026-12-25 16:15 KST",
-      "invested_pct": 44.8,
-      "gross_exposure_pct": 44.8,
+      "as_of": "2026-12-26 06:30 KST",
+      "invested_pct": 44.1,
+      "gross_exposure_pct": 44.1,
       "largest_symbol": "GOOGL",
-      "largest_symbol_pct": 22.3,
-      "top_two_pct": 28.2,
-      "usd_exposure_pct": 36.1,
+      "largest_symbol_pct": 21.9,
+      "top_two_pct": 27.8,
+      "usd_exposure_pct": 35.5,
       "leveraged_pct": 0.0,
       "three_x_pct": 0.0,
-      "crisis_annual_vol_pct": 11.3,
-      "stress_largest_minus_50_pct": -11.2,
-      "stress_correlated_minus_30_pct": -13.4,
-      "stress_fx_minus_10_pct": -3.6,
+      "crisis_annual_vol_pct": 11.1,
+      "stress_largest_minus_50_pct": -11.0,
+      "stress_correlated_minus_30_pct": -13.2,
+      "stress_fx_minus_10_pct": -3.5,
       "issues": [
-        "single_name:GOOGL 22.3% > 15.0%"
+        "single_name:GOOGL 21.9% > 15.0%"
       ],
       "within_limits": false
     },
