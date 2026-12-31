@@ -1,30 +1,30 @@
 {
-  "updated_at": "2026-12-31 16:15 KST",
+  "updated_at": "2027-01-01 06:30 KST",
   "portfolio": {
-    "total_value_krw": 104847998,
+    "total_value_krw": 104433275,
     "original_deposit_krw": 75714217.0,
-    "total_profit_krw": -18618341,
-    "total_profit_pct": -24.59,
+    "total_profit_krw": -3348765,
+    "total_profit_pct": -4.42,
     "cash_krw": 4952360,
     "cash_usd": 13551.72,
     "unsettled_us_sell_krw": 0,
     "upbit_krw": 10506363,
     "exchange_rate": 1334.8,
     "exchange_rate_quality": "verified",
-    "realized_krw": -14945913,
+    "realized_krw": 740200,
     "realized_native": {
-      "krw": -2482378.52,
-      "usd": -9337.38
+      "krw": 740200.36,
+      "usd": 0.0
     },
-    "unrealized_krw": -3672427,
+    "unrealized_krw": -4088965,
     "unrealized_native": {
-      "krw": -1833366.62,
-      "usd": -1377.78
+      "krw": -1835181.94,
+      "usd": -1688.48
     }
   },
   "meta": {
-    "timestamp": "2026-12-31T16:15:36.608906+09:00",
-    "kst": "2026-12-31 16:15 KST",
+    "timestamp": "2027-01-01T06:30:42.015166+09:00",
+    "kst": "2027-01-01 06:30 KST",
     "equity_start": "2026-01-01"
   },
   "strategies": [
@@ -48,7 +48,7 @@
         "ma_period": 5,
         "equity_days": 100
       },
-      "stale_hours": 10.240605932540364,
+      "stale_hours": 24.492124101983176,
       "unrealized_profit": 0,
       "realized_profit_ytd": 740200.36,
       "realized_trades": 46,
@@ -60,7 +60,7 @@
       "cycles_ytd": 46,
       "total_pl_ytd": 740200.36,
       "profit_rate_ytd_pct": 7.05,
-      "stale_weekday_hours": 10.24,
+      "stale_weekday_hours": 24.49,
       "is_stale": false,
       "stale_limit_hours": 36.0,
       "budget_basis": "account",
@@ -94,20 +94,20 @@
         "target_ticker": "139220",
         "rebalance_day": false
       },
-      "stale_hours": 7.254190151890119,
+      "stale_hours": 21.50570857716931,
       "timestamp": "2026-12-31T09:00:21.331264+09:00",
       "unrealized_profit": 0,
-      "realized_profit_ytd": -1246635.0,
-      "realized_trades": 2,
+      "realized_profit_ytd": 0,
+      "realized_trades": 0,
       "wins_ytd": 0,
-      "losses_ytd": 2,
-      "win_rate_pct": 0.0,
+      "losses_ytd": 0,
+      "win_rate_pct": null,
       "mdd_pct": null,
-      "realized_source": "kis_domestic",
-      "cycles_ytd": 2,
-      "total_pl_ytd": -1246635.0,
+      "realized_source": "none",
+      "cycles_ytd": 0,
+      "total_pl_ytd": 0,
       "profit_rate_ytd_pct": null,
-      "stale_weekday_hours": 7.25,
+      "stale_weekday_hours": 21.51,
       "is_stale": false,
       "stale_limit_hours": 36.0,
       "backtest": {
@@ -127,24 +127,24 @@
       "name": "US Quant40",
       "currency": "USD",
       "mode": "live",
-      "value": 18240.25,
+      "value": 18085.25,
       "cost_basis": 19069.6,
       "cash": 5563.392642521233,
-      "profit": -829.35,
+      "profit": -984.35,
       "holdings": [
         {
           "ticker": "SPY",
           "quantity": 25.0,
-          "value": 18240.25,
+          "value": 18085.25,
           "avg_price": 762.7838,
-          "current_price": 729.61,
-          "profit": -829.35,
+          "current_price": 723.41,
+          "profit": -984.35,
           "profit_krw": -27228.547617187498,
-          "profit_rate": -4.35,
+          "profit_rate": -5.16,
           "currency": "USD",
           "bot_reported_qty": 12.0,
           "topped_up_from_account": true,
-          "live_price": 729.61,
+          "live_price": 723.41,
           "mark_to_market": true,
           "name": "SS SPDR S&P 500 TRUST"
         }
@@ -154,21 +154,21 @@
         "signal": "\ud83d\udfe1 Bullish (3/4)",
         "regime": ""
       },
-      "stale_hours": 2561.753279751473,
+      "stale_hours": 2576.0047985456386,
       "timestamp": "2026-09-15T22:30:24.608895",
-      "unrealized_profit": -829.35,
-      "realized_profit_ytd": 1379.86,
-      "realized_trades": 21,
-      "wins_ytd": 13,
-      "losses_ytd": 8,
-      "win_rate_pct": 61.9,
+      "unrealized_profit": -984.35,
+      "realized_profit_ytd": 0,
+      "realized_trades": 0,
+      "wins_ytd": 0,
+      "losses_ytd": 0,
+      "win_rate_pct": null,
       "mdd_pct": null,
-      "realized_source": "kis_overseas",
-      "cycles_ytd": 21,
-      "total_pl_ytd": 550.51,
-      "profit_rate_ytd_pct": 5.15,
+      "realized_source": "none",
+      "cycles_ytd": 0,
+      "total_pl_ytd": -984.35,
+      "profit_rate_ytd_pct": -9.21,
       "unrealized_drift_at_mtm": 0.0,
-      "stale_weekday_hours": 1841.75,
+      "stale_weekday_hours": 1856.0,
       "is_stale": true,
       "stale_limit_hours": 36.0,
       "profit_rate_basis": "budget",
@@ -189,21 +189,21 @@
       "name": "JD Strategy",
       "currency": "USD",
       "mode": "live",
-      "value": 4079.76,
+      "value": 4047.96,
       "cost_basis": 4060.32,
       "cash": 17266.11060887475,
-      "profit": 19.44,
+      "profit": -12.36,
       "holdings": [
         {
           "ticker": "AAPL",
           "quantity": 12,
-          "value": 4079.76,
+          "value": 4047.96,
           "avg_price": 338.35973333333334,
-          "current_price": 339.98,
-          "profit": 19.44,
-          "profit_rate": 0.48,
+          "current_price": 337.33,
+          "profit": -12.36,
+          "profit_rate": -0.3,
           "profit_krw": 54882.4845359375,
-          "live_price": 339.98,
+          "live_price": 337.33,
           "mark_to_market": true,
           "name": "\uc560\ud50c"
         }
@@ -215,21 +215,21 @@
         "regime": "TIGHTENING",
         "is_holding": true
       },
-      "stale_hours": 16.7477564921644,
+      "stale_hours": 30.99927555660407,
       "timestamp": "2026-12-30T23:30:44.142340",
-      "unrealized_profit": 19.44,
-      "realized_profit_ytd": -8875.77,
-      "realized_trades": 35,
-      "wins_ytd": 11,
-      "losses_ytd": 24,
-      "win_rate_pct": 31.4,
+      "unrealized_profit": -12.36,
+      "realized_profit_ytd": 0,
+      "realized_trades": 0,
+      "wins_ytd": 0,
+      "losses_ytd": 0,
+      "win_rate_pct": null,
       "mdd_pct": null,
-      "realized_source": "kis_overseas",
-      "cycles_ytd": 35,
-      "total_pl_ytd": -8856.33,
-      "profit_rate_ytd_pct": -26.54,
-      "unrealized_drift_at_mtm": -21.72,
-      "stale_weekday_hours": 16.75,
+      "realized_source": "none",
+      "cycles_ytd": 0,
+      "total_pl_ytd": -12.36,
+      "profit_rate_ytd_pct": -0.04,
+      "unrealized_drift_at_mtm": -53.52,
+      "stale_weekday_hours": 31.0,
       "is_stale": false,
       "stale_limit_hours": 36.0,
       "profit_rate_basis": "budget",
@@ -250,21 +250,21 @@
       "name": "Dual Momentum",
       "currency": "USD",
       "mode": "live",
-      "value": 29355.45,
+      "value": 29231.55,
       "cost_basis": 29923.32,
       "cash": 13551.72,
-      "profit": -567.87,
+      "profit": -691.77,
       "holdings": [
         {
           "ticker": "EFA",
           "quantity": 295,
-          "value": 29355.45,
+          "value": 29231.55,
           "avg_price": 101.435,
-          "profit": -567.87,
+          "profit": -691.77,
           "currency": "USD",
-          "profit_rate": -1.9,
-          "current_price": 99.51,
-          "live_price": 99.51,
+          "profit_rate": -2.31,
+          "current_price": 99.09,
+          "live_price": 99.09,
           "mark_to_market": true,
           "name": "ISHARES MSCI EAFE"
         }
@@ -274,21 +274,21 @@
         "mode_label": "offensive",
         "rebalance_day": false
       },
-      "stale_hours": 16.739511686431037,
-      "timestamp": "2026-12-30T23:31:14.174437",
-      "unrealized_profit": -567.87,
-      "realized_profit_ytd": -816.29,
-      "realized_trades": 4,
-      "wins_ytd": 2,
-      "losses_ytd": 2,
-      "win_rate_pct": 50.0,
+      "stale_hours": 6.990945304698414,
+      "timestamp": "2026-12-31T23:31:14.482826",
+      "unrealized_profit": -691.77,
+      "realized_profit_ytd": 0,
+      "realized_trades": 0,
+      "wins_ytd": 0,
+      "losses_ytd": 0,
+      "win_rate_pct": null,
       "mdd_pct": null,
-      "realized_source": "kis_overseas",
-      "cycles_ytd": 4,
-      "total_pl_ytd": -1384.16,
-      "profit_rate_ytd_pct": -4.15,
-      "unrealized_drift_at_mtm": -137.17,
-      "stale_weekday_hours": 16.74,
+      "realized_source": "none",
+      "cycles_ytd": 0,
+      "total_pl_ytd": -691.77,
+      "profit_rate_ytd_pct": -2.07,
+      "unrealized_drift_at_mtm": -89.97,
+      "stale_weekday_hours": 6.99,
       "is_stale": false,
       "stale_limit_hours": 36.0,
       "profit_rate_basis": "budget",
@@ -385,18 +385,18 @@
             "reason": "killswitch_liquidation"
           }
         ],
-        "stale_hours": 2695.2353048066298,
+        "stale_hours": 2709.4868244204918,
         "unrealized_profit": -1520265.0,
-        "realized_profit_ytd": -1863460.0,
-        "realized_trades": 92,
-        "wins_ytd": 21,
-        "losses_ytd": 71,
-        "win_rate_pct": 22.8,
+        "realized_profit_ytd": 0,
+        "realized_trades": 0,
+        "wins_ytd": 0,
+        "losses_ytd": 0,
+        "win_rate_pct": null,
         "mdd_pct": null,
-        "realized_source": "kis_domestic",
-        "cycles_ytd": 92,
-        "total_pl_ytd": -3383725.0,
-        "profit_rate_ytd_pct": -13.37,
+        "realized_source": "none",
+        "cycles_ytd": 0,
+        "total_pl_ytd": -1520265.0,
+        "profit_rate_ytd_pct": -6.01,
         "reconciled_closed_holdings": [
           {
             "owner": "hybrid_vb_kr",
@@ -405,7 +405,7 @@
             "broker_quantity": 0,
             "reported_at": "2026-09-10T09:01:12.612669+09:00",
             "closed_at": "2026-09-22T10:15:04+09:00",
-            "verified_at": "2026-12-31T16:15:39.829793+09:00",
+            "verified_at": "2027-01-01T06:30:49.748534+09:00",
             "reason": "closed_after_report_and_absent_from_broker",
             "reported_holding": {
               "ticker": "091170",
@@ -425,7 +425,7 @@
             "broker_quantity": 0,
             "reported_at": "2026-09-10T09:01:12.612669+09:00",
             "closed_at": "2026-09-22T10:15:04+09:00",
-            "verified_at": "2026-12-31T16:15:39.829793+09:00",
+            "verified_at": "2027-01-01T06:30:49.748534+09:00",
             "reason": "closed_after_report_and_absent_from_broker",
             "reported_holding": {
               "ticker": "144600",
@@ -445,7 +445,7 @@
             "broker_quantity": 0,
             "reported_at": "2026-09-10T09:01:12.612669+09:00",
             "closed_at": "2026-09-22T10:15:04+09:00",
-            "verified_at": "2026-12-31T16:15:39.829793+09:00",
+            "verified_at": "2027-01-01T06:30:49.748534+09:00",
             "reason": "closed_after_report_and_absent_from_broker",
             "reported_holding": {
               "ticker": "305720",
@@ -481,20 +481,20 @@
         "heat": 0,
         "dd": -0.5800402180538714,
         "open_positions": 0,
-        "timestamp": "2026-12-30T09:31:35.920591-05:00",
+        "timestamp": "2026-12-31T09:31:34.811008-05:00",
         "closed_positions": [],
-        "stale_hours": 16.73161896864573,
+        "stale_hours": 6.983423654304611,
         "unrealized_profit": 0,
-        "realized_profit_ytd": -808.37,
-        "realized_trades": 32,
-        "wins_ytd": 11,
-        "losses_ytd": 21,
-        "win_rate_pct": 34.4,
+        "realized_profit_ytd": 0,
+        "realized_trades": 0,
+        "wins_ytd": 0,
+        "losses_ytd": 0,
+        "win_rate_pct": null,
         "mdd_pct": null,
-        "realized_source": "kis_overseas",
-        "cycles_ytd": 32,
-        "total_pl_ytd": -808.37,
-        "profit_rate_ytd_pct": -2.42
+        "realized_source": "none",
+        "cycles_ytd": 0,
+        "total_pl_ytd": 0,
+        "profit_rate_ytd_pct": 0.0
       },
       "holdings": [
         {
@@ -538,11 +538,11 @@
         "kr": {},
         "us": {}
       },
-      "stale_hours": 2695.2353048066298,
-      "realized_trades": 124,
-      "cycles_ytd": 124,
+      "stale_hours": 2709.4868244204918,
+      "realized_trades": 0,
+      "cycles_ytd": 0,
       "mdd_pct": null,
-      "stale_weekday_hours": 1927.24,
+      "stale_weekday_hours": 1941.49,
       "is_stale": true,
       "stale_limit_hours": 36.0,
       "backtest_kr": {
@@ -582,7 +582,7 @@
         "exposure": "REDUCE_EXPOSURE",
         "confidence": 60,
         "breadth_score": 46.0,
-        "uptrend_score": 47.9,
+        "uptrend_score": 50.4,
         "top_probability": 0,
         "ftd_active": false,
         "screener_candidates": [],
@@ -590,20 +590,20 @@
         "trend_pass_count": 0,
         "vcp_count": 0
       },
-      "stale_hours": 16.724126854406464,
-      "timestamp": "2026-12-30T23:32:09.565413",
+      "stale_hours": 6.975968162483639,
+      "timestamp": "2026-12-31T23:32:08.410779",
       "unrealized_profit": 0,
-      "realized_profit_ytd": -216.81,
-      "realized_trades": 1,
+      "realized_profit_ytd": 0,
+      "realized_trades": 0,
       "wins_ytd": 0,
-      "losses_ytd": 1,
-      "win_rate_pct": 0.0,
+      "losses_ytd": 0,
+      "win_rate_pct": null,
       "mdd_pct": null,
-      "realized_source": "kis_overseas",
-      "cycles_ytd": 1,
-      "total_pl_ytd": -216.81,
-      "profit_rate_ytd_pct": -0.65,
-      "stale_weekday_hours": 16.72,
+      "realized_source": "none",
+      "cycles_ytd": 0,
+      "total_pl_ytd": 0,
+      "profit_rate_ytd_pct": 0.0,
+      "stale_weekday_hours": 6.98,
       "is_stale": false,
       "stale_limit_hours": 36.0,
       "profit_rate_basis": "budget",
@@ -629,10 +629,10 @@
       "cost_basis": 21767831.56,
       "budget": 45388320.0,
       "unrealized_profit": -285444.56,
-      "realized_profit_ytd": -112390.44,
-      "realized_trades": 101,
-      "total_pl_ytd": -397835.0,
-      "profit_rate_ytd_pct": -0.88,
+      "realized_profit_ytd": 0.0,
+      "realized_trades": 0,
+      "total_pl_ytd": -285444.56,
+      "profit_rate_ytd_pct": -0.63,
       "profit_rate_basis": "budget",
       "investment_return_pct": null,
       "investment_return_status": "unavailable_complete_funding_history_required",
@@ -1073,7 +1073,7 @@
         "cash_in_lieu_status": "unverified_excluded",
         "ledger_updated": "2026-12-31T15:40:04",
         "realized_profit_source": "attributed_broker_fills",
-        "realized_profit_period": "2026",
+        "realized_profit_period": "2027",
         "realized_profit_caveat": "Actual filled orders, average-cost sales, with trading fees expensed. Share consolidations preserve purchase outlay; unverified fractional-share cash payments are excluded.",
         "caveat": "Value is marked from the Toss snapshot, so it is only as fresh as that snapshot. Ledger cash is shown but excluded from `value` \u2014 Toss cash is counted once, in totals.cash_krw."
       },
@@ -1097,17 +1097,17 @@
       "currency": "KRW",
       "mode": "testing",
       "account": "toss",
-      "value": 68501.94,
+      "value": 66686.61,
       "cost_basis": 96158.99,
       "budget": 2669600.0,
-      "unrealized_profit": -27657.06,
+      "unrealized_profit": -29472.38,
       "execution_mode": "real",
       "lifecycle": "experimental",
       "accounting_status": "verified",
-      "realized_profit_ytd": -93.44,
+      "realized_profit_ytd": 0.0,
       "realized_trades": 0,
-      "total_pl_ytd": -27750.495999999996,
-      "profit_rate_ytd_pct": -1.04,
+      "total_pl_ytd": -29472.384000000005,
+      "profit_rate_ytd_pct": -1.1,
       "profit_rate_basis": "budget",
       "holdings": [
         {
@@ -1117,11 +1117,11 @@
           "quantity": 1.0,
           "currency": "USD",
           "avg_price": 72.04,
-          "current_price": 51.32,
-          "value": 51.32,
-          "value_krw": 68501.94,
-          "profit": -20.72,
-          "profit_rate": -28.76,
+          "current_price": 49.96,
+          "value": 49.96,
+          "value_krw": 66686.61,
+          "profit": -22.08,
+          "profit_rate": -30.65,
           "source": "toss",
           "ledger_qty": 1.0
         }
@@ -1159,7 +1159,7 @@
       "name": "Hands-on / Manual",
       "currency": "KRW",
       "mode": "manual",
-      "value": 199490000.06,
+      "value": 200019769.24,
       "holdings": [
         {
           "ticker": "GOOGL",
@@ -1167,13 +1167,13 @@
           "qty": 384.0,
           "quantity": 384.0,
           "currency": "USD",
-          "current_price": 280.18,
-          "value": 107589.12,
-          "value_krw": 143609957.38,
+          "current_price": 280.85,
+          "value": 107846.4,
+          "value_krw": 143953374.72,
           "cost_krw": 187491502.56,
-          "pl_krw": -43881545.18,
-          "profit": -19029.31,
-          "profit_rate": -23.4,
+          "pl_krw": -43538127.84,
+          "profit": -18772.03,
+          "profit_rate": -23.22,
           "source": "toss",
           "bot_claimed_qty": 0.0
         },
@@ -1199,13 +1199,13 @@
           "qty": 26.189041,
           "quantity": 26.189041,
           "currency": "USD",
-          "current_price": 386.04,
-          "value": 10110.02,
-          "value_krw": 13494851.21,
+          "current_price": 391.07,
+          "value": 10241.75,
+          "value_krw": 13670685.58,
           "cost_krw": 15177728.3,
-          "pl_krw": -1682877.09,
-          "profit": -139.94,
-          "profit_rate": -11.09,
+          "pl_krw": -1507042.72,
+          "profit": -8.21,
+          "profit_rate": -9.93,
           "source": "toss",
           "bot_claimed_qty": 0.0
         },
@@ -1215,13 +1215,13 @@
           "qty": 196.98572,
           "quantity": 196.98572,
           "currency": "USD",
-          "current_price": 32.28,
-          "value": 6358.7,
-          "value_krw": 8487591.48,
+          "current_price": 32.32,
+          "value": 6366.58,
+          "value_krw": 8498108.94,
           "cost_krw": 13178758.06,
-          "pl_krw": -4691166.58,
-          "profit": -2541.3,
-          "profit_rate": -35.6,
+          "pl_krw": -4680649.12,
+          "profit": -2533.42,
+          "profit_rate": -35.52,
           "source": "toss",
           "bot_claimed_qty": 0.0
         },
@@ -1243,8 +1243,8 @@
         }
       ],
       "cost_basis": 257167933.92,
-      "total_pl_ytd": -57677933.86,
-      "profit_rate_ytd_pct": -22.43,
+      "total_pl_ytd": -57148164.68,
+      "profit_rate_ytd_pct": -22.22,
       "extra": {
         "note": "Broker positions attributed to no bot: KIS and Toss holdings minus every bot's claimed shares.",
         "ticker_count": 5,
@@ -1253,11 +1253,11 @@
         "kis_unrealized_krw": 0.0,
         "kis_unclaimed_krw": 0.0,
         "kis_unclaimed": {},
-        "toss_krw": 199490000.06,
+        "toss_krw": 200019769.24,
         "toss_ticker_count": 5,
-        "toss_bot_claimed_krw": 21550888.94,
+        "toss_bot_claimed_krw": 21549073.61,
         "toss_cost_krw": 257167933.92,
-        "toss_pl_krw": -57677933.86,
+        "toss_pl_krw": -57148164.68,
         "caveat": "The NMF2 sleeve inside Toss is now its own bot card and is excluded here. P/L uses the broker's own purchase amounts (Toss purchaseAmount / KIS profit), pro-rated by the share no bot claims."
       },
       "kill_state": "ok",
@@ -3026,7 +3026,7 @@
       ],
       [
         "2026-12-31",
-        -1246635.0
+        0.0
       ]
     ],
     "quant40": [
@@ -3908,7 +3908,7 @@
       ],
       [
         "2026-12-31",
-        734820.75
+        -1313910.38
       ]
     ],
     "jd_strategy": [
@@ -4790,7 +4790,7 @@
       ],
       [
         "2026-12-31",
-        -11821429.28
+        -16498.13
       ]
     ],
     "dual_momentum": [
@@ -5672,7 +5672,7 @@
       ],
       [
         "2026-12-31",
-        -1847576.77
+        -923374.6
       ]
     ],
     "hybrid_vb_kr": [
@@ -6554,7 +6554,7 @@
       ],
       [
         "2026-12-31",
-        -3383725.0
+        -1520265.0
       ]
     ],
     "hybrid_vb_us": [
@@ -7436,7 +7436,7 @@
       ],
       [
         "2026-12-31",
-        -1079012.28
+        0.0
       ]
     ],
     "claude_bot": [
@@ -8318,7 +8318,7 @@
       ],
       [
         "2026-12-31",
-        -289397.99
+        0.0
       ]
     ],
     "nmf2": [
@@ -8732,7 +8732,7 @@
       ],
       [
         "2026-12-31",
-        -397835.0
+        -285444.56
       ]
     ],
     "usvb": [
@@ -8974,7 +8974,7 @@
       ],
       [
         "2026-12-31",
-        -27750.5
+        -29472.38
       ]
     ],
     "manual": [
@@ -9388,7 +9388,7 @@
       ],
       [
         "2026-12-31",
-        199490000.06
+        200019769.24
       ]
     ]
   },
@@ -10272,7 +10272,7 @@
       ],
       [
         "2026-12-31",
-        -14945913.34
+        740200.36
       ]
     ],
     "unrealized": [
@@ -11154,7 +11154,7 @@
       ],
       [
         "2026-12-31",
-        -3672427.36
+        -4088965.04
       ]
     ],
     "total": [
@@ -12036,16 +12036,16 @@
       ],
       [
         "2026-12-31",
-        -18618340.7
+        -3348764.69
       ]
     ]
   },
   "realized_pl": {
-    "_updated": "2026-12-31T16:15:16+09:00",
-    "_year": 2026,
+    "_updated": "2027-01-01T06:30:30+09:00",
+    "_year": 2027,
     "_source_mode": "both",
-    "_total_krw": -2369894.64,
-    "_total_usd": -9337.38,
+    "_total_krw": 740200.36,
+    "_total_usd": 0.0,
     "strategies": {
       "BTC_VB": {
         "currency": "KRW",
@@ -12057,103 +12057,119 @@
         "mdd_pct": null,
         "last_trade": {
           "ticker": "KRW-BTC",
-          "exit_date": "2026-12-31T23:59:59+09:00",
+          "exit_date": "2027-12-31T23:59:59+09:00",
           "pnl": 35247.63621889296
         },
         "source": "upbit"
       },
       "HYBRID_VB_KR": {
         "currency": "KRW",
-        "realized_ytd": -1863460.0,
-        "trades_ytd": 92,
-        "wins_ytd": 21,
-        "losses_ytd": 71,
-        "win_rate_pct": 22.8,
+        "realized_ytd": 0.0,
+        "trades_ytd": 0,
+        "wins_ytd": 0,
+        "losses_ytd": 0,
+        "win_rate_pct": null,
         "mdd_pct": null,
-        "last_trade": {
-          "ticker": "305720",
-          "exit_date": "20260922",
-          "pnl": -24010.0
-        },
-        "source": "kis_domestic"
+        "last_trade": null,
+        "source": "none"
       },
       "HYBRID_VB_US": {
         "currency": "USD",
-        "realized_ytd": -808.37,
-        "trades_ytd": 32,
-        "wins_ytd": 11,
-        "losses_ytd": 21,
-        "win_rate_pct": 34.4,
+        "realized_ytd": 0.0,
+        "trades_ytd": 0,
+        "wins_ytd": 0,
+        "losses_ytd": 0,
+        "win_rate_pct": null,
         "mdd_pct": null,
         "last_trade": null,
-        "source": "kis_overseas"
+        "source": "none"
       },
       "KOREA_ETF": {
         "currency": "KRW",
-        "realized_ytd": -1246635.0,
-        "trades_ytd": 2,
+        "realized_ytd": 0.0,
+        "trades_ytd": 0,
         "wins_ytd": 0,
-        "losses_ytd": 2,
-        "win_rate_pct": 0.0,
+        "losses_ytd": 0,
+        "win_rate_pct": null,
         "mdd_pct": null,
-        "last_trade": {
-          "ticker": "139220",
-          "exit_date": "20260803",
-          "pnl": -1245255.0
-        },
-        "source": "kis_domestic"
+        "last_trade": null,
+        "source": "none"
       },
       "JD_STRATEGY": {
         "currency": "USD",
-        "realized_ytd": -8875.77,
-        "trades_ytd": 35,
-        "wins_ytd": 11,
-        "losses_ytd": 24,
-        "win_rate_pct": 31.4,
+        "realized_ytd": 0.0,
+        "trades_ytd": 0,
+        "wins_ytd": 0,
+        "losses_ytd": 0,
+        "win_rate_pct": null,
         "mdd_pct": null,
         "last_trade": null,
-        "source": "kis_overseas"
+        "source": "none"
       },
       "QUANT40": {
         "currency": "USD",
-        "realized_ytd": 1379.86,
-        "trades_ytd": 21,
-        "wins_ytd": 13,
-        "losses_ytd": 8,
-        "win_rate_pct": 61.9,
+        "realized_ytd": 0.0,
+        "trades_ytd": 0,
+        "wins_ytd": 0,
+        "losses_ytd": 0,
+        "win_rate_pct": null,
         "mdd_pct": null,
         "last_trade": null,
-        "source": "kis_overseas"
+        "source": "none"
       },
       "CLAUDE_AI_BOT": {
         "currency": "USD",
-        "realized_ytd": -216.81,
-        "trades_ytd": 1,
+        "realized_ytd": 0.0,
+        "trades_ytd": 0,
         "wins_ytd": 0,
-        "losses_ytd": 1,
-        "win_rate_pct": 0.0,
+        "losses_ytd": 0,
+        "win_rate_pct": null,
         "mdd_pct": null,
         "last_trade": null,
-        "source": "kis_overseas"
+        "source": "none"
       },
       "DUAL_MOMENTUM": {
         "currency": "USD",
-        "realized_ytd": -816.29,
-        "trades_ytd": 4,
-        "wins_ytd": 2,
-        "losses_ytd": 2,
-        "win_rate_pct": 50.0,
+        "realized_ytd": 0.0,
+        "trades_ytd": 0,
+        "wins_ytd": 0,
+        "losses_ytd": 0,
+        "win_rate_pct": null,
         "mdd_pct": null,
         "last_trade": null,
-        "source": "kis_overseas"
+        "source": "none"
       }
     },
     "_errors": [
-      "upbit: bot state says 46 closed trades, Upbit API shows 47 sells in 2026 (58 buys). State file wins \u2014 consider running the bot to reconcile."
+      "upbit: bot state says 46 closed trades, Upbit API shows 0 sells in 2027 (0 buys). State file wins \u2014 consider running the bot to reconcile."
     ],
     "_kis_error": false
   },
   "feed": [
+    {
+      "type": "signal",
+      "title": "LONG Signal Active",
+      "body": "Step 3: Close \u2265 MA(5) \u2192 LONG signal active.",
+      "source": "VB_Strategy",
+      "timestamp": "2027-01-01 06:01:11",
+      "bot": "btc_vb"
+    },
+    {
+      "type": "signal",
+      "title": "Target Set",
+      "body": "Step 4: Breakout target = \u20a966,617,000 + 0.4 \u00d7 \u20a92,377,000 = \u20a967,567,800",
+      "source": "VB_Strategy",
+      "timestamp": "2027-01-01 06:01:11",
+      "bot": "btc_vb"
+    },
+    {
+      "type": "session",
+      "title": "Daily Run Started",
+      "body": "BTC VB Strategy \u2014 Daily Run 2027-01-01",
+      "source": "VB_Strategy",
+      "timestamp": "2027-01-01 06:00:09",
+      "bot": "btc_vb"
+    },
     {
       "type": "session",
       "title": "Session Complete",
@@ -12369,39 +12385,15 @@
       "source": "VB_Strategy",
       "timestamp": "2026-12-25 10:16:59",
       "bot": "btc_vb"
-    },
-    {
-      "type": "trade_buy",
-      "title": "Breakout Triggered",
-      "body": "BREAKOUT! \u20a966,740,000 \u2265 \u20a966,726,371",
-      "source": "VB_Strategy",
-      "timestamp": "2026-12-25 10:16:53",
-      "bot": "btc_vb"
-    },
-    {
-      "type": "trade_buy",
-      "title": "Breakout Triggered",
-      "body": "Step 7: Breakout triggered! Placing market buy for \u20a93,123,983...",
-      "source": "VB_Strategy",
-      "timestamp": "2026-12-25 10:16:53",
-      "bot": "btc_vb"
-    },
-    {
-      "type": "signal",
-      "title": "LONG Signal Active",
-      "body": "Step 3: Close \u2265 MA(5) \u2192 LONG signal active.",
-      "source": "VB_Strategy",
-      "timestamp": "2026-12-25 06:01:25",
-      "bot": "btc_vb"
     }
   ],
-  "mark_to_market_at": "2026-12-31 16:15 KST",
+  "mark_to_market_at": "2027-01-01 06:30 KST",
   "accounts": {
     "toss": {
-      "total_krw": 221093934.91,
+      "total_krw": 221621888.76,
       "cash_krw": 53045.91,
-      "holdings_krw": 221040889.0,
-      "as_of": "2026-12-31T16:15:11+09:00",
+      "holdings_krw": 221568842.85,
+      "as_of": "2027-01-01T06:30:22+09:00",
       "stale": false,
       "usable": true,
       "age_hours": 0.01,
@@ -12434,7 +12426,7 @@
         "net_krw": 0.0,
         "open_buy_reserved_krw": 0.0,
         "deposit_krw": 53045.91,
-        "app_total_krw": 221093934.91,
+        "app_total_krw": 221621888.76,
         "settles_on": null,
         "entry_count": 0,
         "entries": []
@@ -12443,14 +12435,14 @@
       "quality_status": "verified"
     },
     "kis": {
-      "total_krw": 94341634.86,
+      "total_krw": 93926912.5,
       "cash_krw": 23041195.86,
-      "stock_krw": 71300439.01,
-      "as_of": "2026-12-31 16:15 KST",
+      "stock_krw": 70885716.65,
+      "as_of": "2027-01-01 06:30 KST",
       "stale": false,
       "quality_status": "verified",
       "kr_stock_krw": 2324035.0,
-      "us_stock_krw": 68976404.01,
+      "us_stock_krw": 68561681.65,
       "krw_cash_krw": 4952360.0,
       "usd_cash_usd": 13551.72,
       "unsettled_us_sell_krw": 0.0,
@@ -12463,8 +12455,8 @@
         "unsettled_us_buy_krw": 0.0,
         "net_applied_krw": 0.0,
         "double_count_avoided_krw": 0.0,
-        "broker_total_krw": 94341632.0,
-        "gap_vs_broker_krw": 2.86
+        "broker_total_krw": 93926910.0,
+        "gap_vs_broker_krw": 2.5
       }
     },
     "upbit": {
@@ -12474,16 +12466,16 @@
       "as_of": "2026-12-31",
       "stale": false,
       "is_holding": false,
-      "age_days": 0.68,
+      "age_days": 1.27,
       "quality_status": "verified"
     },
     "cma": {
-      "total_krw": 155181555.0,
-      "cash_krw": 155181555.0,
-      "krw_cash_krw": 155181555.0,
+      "total_krw": 155192714.0,
+      "cash_krw": 155192714.0,
+      "krw_cash_krw": 155192714.0,
       "stock_krw": 0.0,
       "label": "KIS CMA",
-      "as_of": "2026-12-31T16:15:40.185143+09:00",
+      "as_of": "2027-01-01T06:30:57.325757+09:00",
       "stale": false,
       "quality_status": "verified"
     }
@@ -12817,7 +12809,7 @@
         "broker_quantity": 0,
         "reported_at": "2026-09-10T09:01:12.612669+09:00",
         "closed_at": "2026-09-22T10:15:04+09:00",
-        "verified_at": "2026-12-31T16:15:39.829793+09:00",
+        "verified_at": "2027-01-01T06:30:49.748534+09:00",
         "reason": "closed_after_report_and_absent_from_broker"
       },
       {
@@ -12827,7 +12819,7 @@
         "broker_quantity": 0,
         "reported_at": "2026-09-10T09:01:12.612669+09:00",
         "closed_at": "2026-09-22T10:15:04+09:00",
-        "verified_at": "2026-12-31T16:15:39.829793+09:00",
+        "verified_at": "2027-01-01T06:30:49.748534+09:00",
         "reason": "closed_after_report_and_absent_from_broker"
       },
       {
@@ -12837,19 +12829,19 @@
         "broker_quantity": 0,
         "reported_at": "2026-09-10T09:01:12.612669+09:00",
         "closed_at": "2026-09-22T10:15:04+09:00",
-        "verified_at": "2026-12-31T16:15:39.829793+09:00",
+        "verified_at": "2027-01-01T06:30:49.748534+09:00",
         "reason": "closed_after_report_and_absent_from_broker"
       }
     ]
   },
   "allocation": {
     "as_of": "2026-10-10T08:20:04",
-    "age_hours": 1975.93,
+    "age_hours": 1990.18,
     "stale": true,
     "applied": true,
     "applied_at": "2026-10-10T08:20:04",
     "policy_version": "v2-fleet-etf-equal-weight",
-    "capital_krw": 481123487.77,
+    "capital_krw": 481247878.26,
     "capital_as_of": "2026-12-31 06:31 KST",
     "capital_basis": "measured+external",
     "fx": 1334.8,
@@ -12863,8 +12855,8 @@
       "fx": 1339.2
     },
     "level0": {
-      "manual_krw": 199490000.06,
-      "residual_krw": 281633487.71
+      "manual_krw": 200019769.24,
+      "residual_krw": 281228109.02
     },
     "level1": {
       "X": 0.8,
@@ -12879,9 +12871,9 @@
     },
     "level2": {
       "N": 5,
-      "exposure_budget_krw": 384898790.22,
-      "per_bot_krw": 37081758.03,
-      "fleet_pool_krw": 185408790.16,
+      "exposure_budget_krw": 384998302.61,
+      "per_bot_krw": 36995706.67,
+      "fleet_pool_krw": 184978533.37,
       "fleet_recalled": false,
       "roster": [
         "jd_strategy",
@@ -12911,7 +12903,7 @@
         "drift_krw": 0.0,
         "ramped": false,
         "held_by_band": true,
-        "uncapped_krw": 37081758.03,
+        "uncapped_krw": 36995706.67,
         "limited_by": "band",
         "ramp_factor": null,
         "runs_to_target": null,
@@ -12931,7 +12923,7 @@
         "drift_krw": 0.0,
         "ramped": false,
         "held_by_band": true,
-        "uncapped_krw": 37081758.03,
+        "uncapped_krw": 36995706.67,
         "limited_by": "band",
         "ramp_factor": null,
         "runs_to_target": null,
@@ -12946,12 +12938,12 @@
         "why": "",
         "currency": "USD",
         "current_krw": 44547294.85,
-        "held_krw": 39183654.66,
+        "held_krw": 39018272.94,
         "target_krw": 44547294.85,
         "drift_krw": 0.0,
         "ramped": false,
         "held_by_band": true,
-        "uncapped_krw": 37081758.03,
+        "uncapped_krw": 36995706.67,
         "limited_by": "band",
         "ramp_factor": null,
         "runs_to_target": null,
@@ -12971,7 +12963,7 @@
         "drift_krw": 0.0,
         "ramped": false,
         "held_by_band": true,
-        "uncapped_krw": 37081758.03,
+        "uncapped_krw": 36995706.67,
         "limited_by": "band",
         "ramp_factor": null,
         "runs_to_target": null,
@@ -12986,12 +12978,12 @@
         "why": "",
         "currency": "USD",
         "current_krw": 44547294.85,
-        "held_krw": 5445663.65,
+        "held_krw": 5403217.01,
         "target_krw": 44547294.85,
         "drift_krw": 0.0,
         "ramped": false,
         "held_by_band": true,
-        "uncapped_krw": 37081758.03,
+        "uncapped_krw": 36995706.67,
         "limited_by": "band",
         "ramp_factor": null,
         "runs_to_target": null,
@@ -13082,7 +13074,7 @@
         "why": "killed(mdd)",
         "currency": "USD",
         "current_krw": 14270587.06,
-        "held_krw": 24347085.7,
+        "held_krw": 24140191.7,
         "target_krw": 0.0,
         "drift_krw": -14270587.06,
         "ramped": false,
@@ -13101,7 +13093,7 @@
         "why": "testing",
         "currency": "USD",
         "current_krw": 2669600.0,
-        "held_krw": 68501.94,
+        "held_krw": 66686.61,
         "target_krw": 0.0,
         "drift_krw": -2669600.0,
         "ramped": false,
@@ -13115,28 +13107,28 @@
     ]
   },
   "totals": {
-    "investments_krw": 481123487.77,
-    "bots_krw": 92851327.95,
-    "manual_krw": 199490000.06,
-    "cash_krw": 188782159.77,
+    "investments_krw": 481247878.26,
+    "bots_krw": 92434790.26,
+    "manual_krw": 200019769.24,
+    "cash_krw": 188793318.77,
     "split_pct": {
-      "bots": 19.3,
-      "manual": 41.46,
-      "cash": 39.24
+      "bots": 19.21,
+      "manual": 41.56,
+      "cash": 39.23
     },
     "reconciliation_gap_krw": -0.01,
     "reconciliation_gap_pct": 0.0,
     "reconciliation_warning": false,
-    "bots_cards_krw": 103357690.83,
+    "bots_cards_krw": 102941153.14,
     "unreported_bot_positions_krw": 0.0,
     "bots_breakdown": {
-      "kis_krw": 71300439.01,
+      "kis_krw": 70885716.65,
       "upbit_krw": 0.0,
-      "toss_krw": 21550888.94
+      "toss_krw": 21549073.61
     },
     "manual_breakdown": {
       "kis_krw": 0.0,
-      "toss_krw": 199490000.06
+      "toss_krw": 200019769.24
     },
     "cash_breakdown": {
       "kis_krw": 23041195.86,
@@ -13194,7 +13186,7 @@
   },
   "investment_guidance": {
     "objective": "\uc7a5\uae30 \ubcf5\ub9ac \uc131\uc7a5\uacfc \ud070 \uc190\uc2e4 \uc81c\ud55c",
-    "generated_at": "2026-12-31 16:15 KST",
+    "generated_at": "2027-01-01 06:30 KST",
     "residual_decision": "\ubcf4\uc720\u00b7\uad00\ucc30, \uccad\uc0b0\uc740 \ubcc4\ub3c4 \uacb0\uc815",
     "watch_quality": "verified",
     "watch": [
@@ -13204,10 +13196,10 @@
         "name": "SS SPDR S&P 500 TRUST",
         "quantity": 25.0,
         "currency": "USD",
-        "value_krw": 24347085.7,
-        "current_price": 729.61,
+        "value_krw": 24140191.7,
+        "current_price": 723.41,
         "cost_price": 762.7838,
-        "recovery_needed_pct": 4.546785268842268,
+        "recovery_needed_pct": 5.442805601249656,
         "status": "observe",
         "decision": "\ubcf4\uc720\u00b7\uad00\ucc30 \u00b7 \uccad\uc0b0 \ubcc4\ub3c4 \uacb0\uc815",
         "automatic_liquidation": false
@@ -13246,9 +13238,9 @@
         "name": "TQQQ",
         "quantity": 1.0,
         "currency": "USD",
-        "value_krw": 68501.936,
+        "value_krw": 66686.608,
         "cost_price": 72.04,
-        "current_price": 51.32,
+        "current_price": 49.96,
         "recovery_needed_pct": null,
         "status": "observe",
         "decision": "\uc794\uc5ec \ubcf4\uc720 \uad00\ucc30 \u00b7 \uc7ac\uc9c4\uc785 \ubcf4\ub958",
@@ -13259,10 +13251,10 @@
       {
         "ticker": "GOOGL",
         "name": "\uc54c\ud30c\ubcb3 A",
-        "value_krw": 143609957.38,
-        "weight_pct": 29.84887685397151,
-        "pl_krw": -43881545.18,
-        "recovery_needed_pct": 30.55606030429143,
+        "value_krw": 143953374.72,
+        "weight_pct": 29.912521430843057,
+        "pl_krw": -43538127.84,
+        "recovery_needed_pct": 30.24460379944889,
         "direction": "\uc9d1\uc911\ub3c4 \ucd95\uc18c \uac80\ud1a0",
         "proposal": "\ucd94\uac00\ub9e4\uc218 \ubcf4\ub958. \uc804\uccb4 \uc790\uc0b0 \ube44\uc911\uc744 \uc6b0\uc120 15% \uc774\ub0b4\ub85c \ub0ae\ucd94\ub294 \ubd84\ud560 \uc870\uc815\uc548\uc744 \uac80\ud1a0\ud569\ub2c8\ub2e4.",
         "timing": "\uc774\ubc88 \uc8fc \ube44\uc911\u00b7\ud658\uc728\u00b7\uc138\ud6c4 \ube44\uc6a9 \uac80\ud1a0 \u2192 \ub2e4\uc74c \uacf5\uc2dc \ud6c4 \uac80\uc0c9\u00b7\ud074\ub77c\uc6b0\ub4dc \uc774\uc775\uacfc \ud22c\uc790\uc9c0\ucd9c \ub300\ube44 \ud604\uae08\ud750\ub984 \ud655\uc778",
@@ -13277,7 +13269,7 @@
         "ticker": "018120",
         "name": "\uc9c4\ub85c\ubc1c\ud6a8",
         "value_krw": 33579000.0,
-        "weight_pct": 6.979289278858147,
+        "weight_pct": 6.9774853078642645,
         "pl_krw": -7196390.0,
         "recovery_needed_pct": 21.431221894636533,
         "direction": "\ubc30\ub2f9\u00b7\ud604\uae08\ud750\ub984 \ud655\uc778",
@@ -13293,10 +13285,10 @@
       {
         "ticker": "TSLA",
         "name": "\ud14c\uc2ac\ub77c",
-        "value_krw": 13494851.21,
-        "weight_pct": 2.8048622761171838,
-        "pl_krw": -1682877.09,
-        "recovery_needed_pct": 12.470512374030097,
+        "value_krw": 13670685.58,
+        "weight_pct": 2.8406744626963834,
+        "pl_krw": -1507042.72,
+        "recovery_needed_pct": 11.023900090312821,
         "direction": "\uc2e4\uc801 \ud655\uc778 \ud6c4 \ud310\ub2e8",
         "proposal": "\uae30\uc874 \uc18c\uaddc\ubaa8 \ube44\uc911 \uad00\ucc30. \uc131\uc7a5\uc8fc \uc804\uccb4 \ub178\ucd9c\uacfc \uc218\uc775\uc131 \uac80\uc99d \uc804 \uc99d\uc561\uc744 \ubcf4\ub958\ud569\ub2c8\ub2e4.",
         "timing": "\uacf5\uc2dd IR \uc608\uc815 2026-10-21 \uc2e4\uc801 \ubc1c\ud45c \u2192 \uacf5\uc2dc \ud6c4 2\uac70\ub798\uc77c \ub3d9\uc548 \ub9c8\uc9c4\u00b7\uc790\uc720\ud604\uae08\ud750\ub984\u00b7\uac00\uc774\ub358\uc2a4 \ud655\uc778",
@@ -13310,10 +13302,10 @@
       {
         "ticker": "NKE",
         "name": "\ub098\uc774\ud0a4",
-        "value_krw": 8487591.48,
-        "weight_pct": 1.764119128612876,
-        "pl_krw": -4691166.58,
-        "recovery_needed_pct": 55.270880921332946,
+        "value_krw": 8498108.94,
+        "weight_pct": 1.7658486039929704,
+        "pl_krw": -4680649.12,
+        "recovery_needed_pct": 55.07871401799189,
         "direction": "\ud68c\ubcf5 \uc99d\uac70 \uad00\ucc30",
         "proposal": "\ucd94\uac00\ub9e4\uc218 \ubcf4\ub958. \ub9e4\ucd9c \ud68c\ubcf5\uacfc \ub9c8\uc9c4 \uac1c\uc120\uc774 \ud568\uaed8 \uc774\uc5b4\uc9c8 \ub54c \uc720\uc9c0\u00b7\ucd95\uc18c\ub97c \ub2e4\uc2dc \ud310\ub2e8\ud569\ub2c8\ub2e4.",
         "timing": "10\uc6d4 \ub9d0 \uc911\uac04 \uac80\ud1a0 \u2192 \ub2e4\uc74c \uc2e4\uc801\uc5d0\uc11c Direct \ub9e4\ucd9c\u00b7\uc911\uad6d \uc218\uc694\u00b7\uc7ac\uace0\u00b7\ud604\uae08\ud750\ub984 \ud655\uc778",
@@ -13328,7 +13320,7 @@
         "ticker": "463050",
         "name": "TIME K\ubc14\uc774\uc624\uc561\ud2f0\ube0c",
         "value_krw": 318600.0,
-        "weight_pct": 0.06622000548688782,
+        "weight_pct": 0.06620288927858348,
         "pl_krw": -225955.0,
         "recovery_needed_pct": 70.9212178279975,
         "direction": "\uc791\uc740 \uc794\uc5ec \ud3ec\uc9c0\uc158 \uc815\ub9ac \uac80\ud1a0",
@@ -13428,7 +13420,7 @@
     ]
   },
   "risk_verification": {
-    "verified_at": "2026-12-31 16:15 KST",
+    "verified_at": "2027-01-01 06:30 KST",
     "rollout_date": "2026-12-18",
     "guardrails": {
       "no_expand": true,
@@ -13448,11 +13440,11 @@
       "regression_tests_passed": 903
     },
     "unified_risk": {
-      "as_of": "2026-12-31 16:15 KST",
+      "as_of": "2027-01-01 06:30 KST",
       "invested_pct": 43.6,
       "gross_exposure_pct": 43.7,
       "largest_symbol": "GOOGL",
-      "largest_symbol_pct": 21.4,
+      "largest_symbol_pct": 21.5,
       "top_two_pct": 27.3,
       "usd_exposure_pct": 35.0,
       "leveraged_pct": 0.0,
@@ -13462,7 +13454,7 @@
       "stress_correlated_minus_30_pct": -13.1,
       "stress_fx_minus_10_pct": -3.5,
       "issues": [
-        "single_name:GOOGL 21.4% > 15.0%"
+        "single_name:GOOGL 21.5% > 15.0%"
       ],
       "within_limits": false
     },
