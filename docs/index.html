@@ -1381,7 +1381,7 @@ function coreMetrics(d) {
   }
   if (on('realized')) {
     const t = d.trades || 0;
-    o += mCell(p + 'Realized YTD',
+    o += mCell(p + 'Realized (2026~)',
       // "(18t)", not "(18 trades)": the long form wraps inside its cell and
       // makes that one cell two lines tall, so the metric row grows and stops
       // lining up with the card above it. Matches the "(18c)" cycle style.
@@ -1698,7 +1698,7 @@ function buildComparisonChart(equitySeries, aggregateSeries, strategies) {
   const section = h('section', 'cmp fade-in d1');
   section.innerHTML = `
     <div class="cmp-hdr">
-      <h2 class="cmp-title">Strategy Comparison · 2026 YTD</h2>
+      <h2 class="cmp-title">Strategy Comparison · Since 2026</h2>
       <div class="cmp-sub">Total P/L per bot (realized + unrealized accrued) + portfolio sum, ${VIEW.amounts ? 'in KRW' : 'as % of total capital'}</div>
     </div>
     <div class="cmp-chart">
@@ -2263,7 +2263,7 @@ function render(data) {
         <div class="hero-lbl">전체 자산 / TOTAL CAPITAL</div>
         <div class="hero-val">${VIEW.amounts ? '₩' + Math.round(T.investments_krw).toLocaleString() : '100%'}</div>
         <div class="hero-sub">${VIEW.amounts ? '≈ $' + Math.round(invUSD).toLocaleString() + ' · ' : 'the whole, across '}KIS + CMA + Upbit + Toss</div>
-        <div class="hero-pnl ${unknownPl ? '' : pnlClass(totalPnlCombined)}">Bot P/L YTD ${unknownPl ? '미확인 · 손익 데이터 누락' : fmtPnl(totalPnlCombined, 'KRW') + (VIEW.amounts ? '' : ' of capital') + (totalPnlPct === null ? '' : ' (' + (totalPnlPct >= 0 ? '+' : '') + totalPnlPct.toFixed(2) + '% of deposits)')} · 보고값${positionUnverified ? ' · 보유 수량 대사 필요' : ''}</div>
+        <div class="hero-pnl ${unknownPl ? '' : pnlClass(totalPnlCombined)}">Bot P/L (2026~) ${unknownPl ? '미확인 · 손익 데이터 누락' : fmtPnl(totalPnlCombined, 'KRW') + (VIEW.amounts ? '' : ' of capital') + (totalPnlPct === null ? '' : ' (' + (totalPnlPct >= 0 ? '+' : '') + totalPnlPct.toFixed(2) + '% of deposits)')} · 보고값${positionUnverified ? ' · 보유 수량 대사 필요' : ''}</div>
       </div>
       <div class="hero-accts">
         ${tile('kis', 'KIS')}${tile('cma', 'CMA')}${tile('upbit', 'Upbit')}${tile('toss', 'Toss')}
@@ -2307,12 +2307,12 @@ function render(data) {
     { lbl: 'KIS Cash', val: won(cashKRW),
       sub: VIEW.amounts ? '$' + cashUSD.toLocaleString(undefined, {maximumFractionDigits: 0}) + ' USD'
                         : '+ ' + fmtVal(cashUSD, 'USD') + ' in USD' },
-    { lbl: 'Realized YTD · 보고값', val: realCombined === null ? '미확인' : fmtPnl(realCombined, 'KRW'), cls: realCombined === null ? '' : pnlClass(realCombined), sub: realCombined === null ? '손익 구성 데이터 누락' : 'KRW ' + fmtPnl(realKRW, 'KRW') + ' + USD ' + fmtPnl(realUSD, 'USD') },
+    { lbl: 'Realized (2026~) · 보고값', val: realCombined === null ? '미확인' : fmtPnl(realCombined, 'KRW'), cls: realCombined === null ? '' : pnlClass(realCombined), sub: realCombined === null ? '손익 구성 데이터 누락' : 'KRW ' + fmtPnl(realKRW, 'KRW') + ' + USD ' + fmtPnl(realUSD, 'USD') },
     { lbl: 'Unrealized · 보고값', val: unrealCombined === null ? '미확인' : fmtPnl(unrealCombined, 'KRW'), cls: unrealCombined === null ? '' : pnlClass(unrealCombined), sub: unrealCombined === null ? '손익 구성 데이터 누락' : 'KRW ' + fmtPnl(unrealKRW, 'KRW') + ' + USD ' + fmtPnl(unrealUSD, 'USD') },
     ...(plAdjustment !== null && Math.abs(plAdjustment) >= 1 ? [{ lbl: 'P/L adjustments', val: fmtPnl(plAdjustment, 'KRW'), cls: pnlClass(plAdjustment), sub: 'Included in bot total P/L' }] : []),
   ] : [
     { lbl: 'KIS Cash', val: '—', sub: 'Waiting for data update' },
-    { lbl: 'Realized YTD', val: '—', sub: 'Waiting for data update' },
+    { lbl: 'Realized (2026~)', val: '—', sub: 'Waiting for data update' },
     { lbl: 'Unrealized', val: '—', sub: 'Waiting for data update' },
   ];
   stripData.forEach(d => {
@@ -2366,7 +2366,7 @@ function render(data) {
     '카드 하나가 운용 전략 하나입니다. Live·Testing·Paper·관찰 표시는 각 전략의 현재 실행 모드입니다. ' +
     '모의 운용 금액과 손익은 카드에 표시하며 실제 계좌 합계에 포함하지 않습니다. <b>Invested</b> 투입한 원금 · <b>Budget Cap</b> 이 봇에 허용된 최대 금액 · ' +
     '<b>Market Value</b> 지금 평가액 · <b>Unrealized</b> 아직 팔지 않은 포지션의 평가손익 · ' +
-    '<b>Realized YTD</b> 올해 확정한 손익(거래 수) · <b>Total P/L</b> 둘을 합친 올해 손익 · ' +
+    '<b>Realized (2026~)</b> 2026년 이후 확정한 누적 손익(거래 수) · <b>Total P/L</b> 실현+미실현 누적 손익(2026~) · ' +
     '<b>Profit %</b> 한도 대비 수익률 · <b>Win Rate</b> 이긴 거래의 비율(사이클 수) · ' +
     '<b>BT</b> 백테스트(과거 데이터로 시험한) 수치 · <b>MDD</b> 최대 낙폭.' +
     (VIEW.amounts ? '' : ' 실제 운용 금액은 총자본 대비 비율(%)이며, 모의 금액의 비율 기준은 해당 카드에 표시합니다.');
